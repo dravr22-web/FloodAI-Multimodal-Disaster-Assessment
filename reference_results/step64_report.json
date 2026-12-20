@@ -1,0 +1,103 @@
+{
+  "stage": 64,
+  "utc": "2026-11-21T01:51:03.414655+00:00",
+  "status": "COMPLETE_ONE_TIME_GERMANY_EXTERNAL_DOMAIN",
+  "training_performed": false,
+  "germany_based_tuning_performed": false,
+  "external_test_accessed": true,
+  "attempt_marker_path": "E:\\Flood_AI\\results\\spacenet8_step64_germany_one_time\\step64_attempt_started.json",
+  "checkpoint_epoch": 7,
+  "checkpoint_sha256": "8c1bbf3a23c2602ba94bf0ec9714eb5877d2c2dcd9a1dd874b081248b543be77",
+  "policy": "flood_priority",
+  "thresholds": {
+    "benchmark_nonflood_building": 0.9,
+    "benchmark_flood_building": 0.2,
+    "benchmark_nonflood_road": 0.8,
+    "benchmark_flood_road": 0.7
+  },
+  "amp": "cuda_fp16_autocast",
+  "torch_version": "2.3.1+cu121",
+  "timm_version": "1.0.7",
+  "python_version": "3.11.14",
+  "cuda_device": "Quadro P5200 with Max-Q Design",
+  "germany_manifest_sha256": "92bf785d63724c5421d50a1e49a5b5ba73a3b5c287abcdc65686e17b8f03835e",
+  "louisiana_validation_macro_iou_reference": 0.259445381662112,
+  "germany_tiles_processed": 1272,
+  "germany_sources_analyzed": 202,
+  "valid_pixels": 208058775,
+  "per_class_metrics": {
+    "benchmark_nonflood_building": {
+      "tp": 385075,
+      "fp": 418147,
+      "fn": 1309525,
+      "tn": 205946028,
+      "iou": 0.18226271295143243,
+      "dice": 0.3083286158901635,
+      "precision": 0.479412914486904,
+      "recall": 0.2272365159919745
+    },
+    "benchmark_flood_building": {
+      "tp": 137497,
+      "fp": 707229,
+      "fn": 570010,
+      "tn": 206644039,
+      "iou": 0.09718915755306998,
+      "dice": 0.17716025880135264,
+      "precision": 0.16277112341753422,
+      "recall": 0.19434012667012482
+    },
+    "benchmark_nonflood_road": {
+      "tp": 992675,
+      "fp": 1398408,
+      "fn": 3145188,
+      "tn": 202522504,
+      "iou": 0.17930390329519635,
+      "dice": 0.3040843039596284,
+      "precision": 0.41515706481121734,
+      "recall": 0.23990040269578766
+    },
+    "benchmark_flood_road": {
+      "tp": 20634,
+      "fp": 143502,
+      "fn": 886193,
+      "tn": 207008446,
+      "iou": 0.019645273052538777,
+      "dice": 0.03853354410936699,
+      "precision": 0.1257128235122094,
+      "recall": 0.022754064446691594
+    }
+  },
+  "macro_iou": 0.11960026171305937,
+  "delta_vs_louisiana_validation_pp": -13.984511994905263,
+  "source_bootstrap_resamples_requested": 2000,
+  "source_bootstrap_resamples_valid": 2000,
+  "source_bootstrap_percentile_95_ci_macro_iou": [
+    0.09926913416567074,
+    0.14316742181072975
+  ],
+  "within_pair_conflicts": {
+    "building": 0,
+    "road": 0
+  },
+  "cross_category_overlap": {
+    "building_road_overlap_pixels": 8055,
+    "both_flooded_building_and_road_pixels": 2974,
+    "fraction_of_valid_pixels": 3.8715021752867666e-05
+  },
+  "protocol_evidence": {
+    "step57_lock_sha256": "f530b7cecfb97672c5230830657ea8bd02de5d56dfbf7fae00517fd3da55e9b0",
+    "step60_report_sha256": "4e796b57e1605fbd61d7d94964f46e8fe5581b5214a1d7d4c954cd4e0d2a2ee9",
+    "architecture_code_sha256": "439c054bb7872e92e100545c4e5665da6d2ce5dc44f9ddfb00457f75fd683a91",
+    "policy_code_sha256": "ca8539601a12a96ce421aa94424b6580248b5e2699228d1f9f69269196a79eda",
+    "step38_source_sha256": "207491e15fb32b4f7cdde3ecb1dec3fb00bbcc698374b0d6ae66d8309a966463"
+  },
+  "reporting_limitations": [
+    "External-domain SpaceNet8 benchmark segmentation, not verified real-world causal flood damage.",
+    "Benchmark nonflood denotes label convention, not verified-negative flood-status observation.",
+    "Louisiana checkpoint and policy were selected on Louisiana validation.",
+    "Louisiana train/validation satellite acquisition independence remains unverified.",
+    "Source bootstrap assumes source units; distinct acquisition independence not established.",
+    "Do not change checkpoint, preprocessing or thresholds based on Germany performance.",
+    "The comparison of Louisiana and Germany IoU is descriptive, not a paired controlled comparison."
+  ]
+}

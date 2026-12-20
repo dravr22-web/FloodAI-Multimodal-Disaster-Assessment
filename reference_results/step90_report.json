@@ -1,0 +1,37 @@
+{
+  "candidate_pairs": 521,
+  "content_fields_used": [
+    "tweet_text",
+    "image_path",
+    "image_pixels",
+    "identity",
+    "event",
+    "split"
+  ],
+  "created_utc": "2026-11-22T14:35:13.857257+00:00",
+  "final_test_authorized": false,
+  "labels_used": false,
+  "limitations": [
+    "Image thumbnails and tweet text support human assessment but cannot establish absence of all near duplicates.",
+    "A literal duplicate image may occur with distinct text and does not automatically prove invalid test classification.",
+    "The Sri Lanka partition is annotation-exposed historically and test content has now also been inspected in contamination audits.",
+    "No review decisions have been made; exclusions and test-readiness remain unapproved."
+  ],
+  "model_inference": false,
+  "models_retrained": false,
+  "prediction_scores_used": false,
+  "review_completed": 0,
+  "review_pending": 521,
+  "source_csv_physically_contains_labels": true,
+  "source_sha256": {
+    "step88_report": "2d2f590148a720f7f2e8b8825042dafce14e5d2cad63858aa09d26323f09d613",
+    "step89_integrity": "a23a3cc9eb49f21ada0964ac4083d8bc4abe3384710e1949de0dbe3489920c7f",
+    "step89_queue": "2755e54234605faa2199d3403ed18be052cae67d8a823e44652e217ec43df63b",
+    "step89_report": "7b8449c6e13fa3cdc64d36e009239a46f4d43e9fe846d950a579b859d30cf160"
+  },
+  "stage": 90,
+  "status": "HUMAN_EVIDENCE_PREPARED_REVIEW_PENDING",
+  "test_content_accessed": true,
+  "test_labels_accessed": false,
+  "test_status": "HOLD_FINAL_TEST_PENDING_REVIEW"
+}

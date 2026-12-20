@@ -1,0 +1,68 @@
+{
+  "calibration_fitted": false,
+  "created_utc": "2026-11-22T08:12:25.370970+00:00",
+  "dataset": "CrisisMMD humanitarian development events only",
+  "fold_count": 5,
+  "folds": [
+    {
+      "elapsed_seconds": 1949.07,
+      "epochs": 4,
+      "fold_event": "california_wildfires",
+      "oof_n": 1589,
+      "train_n": 10967
+    },
+    {
+      "elapsed_seconds": 2013.26,
+      "epochs": 4,
+      "fold_event": "hurricane_harvey",
+      "oof_n": 4434,
+      "train_n": 8122
+    },
+    {
+      "elapsed_seconds": 1741.96,
+      "epochs": 4,
+      "fold_event": "hurricane_maria",
+      "oof_n": 4556,
+      "train_n": 8000
+    },
+    {
+      "elapsed_seconds": 1554.31,
+      "epochs": 4,
+      "fold_event": "iraq_iran_earthquake",
+      "oof_n": 597,
+      "train_n": 11959
+    },
+    {
+      "elapsed_seconds": 3072.99,
+      "epochs": 4,
+      "fold_event": "mexico_earthquake",
+      "oof_n": 1380,
+      "train_n": 11176
+    }
+  ],
+  "fusion_fitted": false,
+  "input_provenance": {
+    "event_counts": {
+      "california_wildfires": 1589,
+      "hurricane_harvey": 4434,
+      "hurricane_maria": 4556,
+      "iraq_iran_earthquake": 597,
+      "mexico_earthquake": 1380
+    },
+    "lock_integrity_sha256": "dd889d76662f810c3974e3435579b55c092f305de4895c80e6d9e3a8d3eb517c",
+    "lock_report_sha256": "c85f61066f6d63b35f56166313c637db13f5704ceaaec3eb147614a901191db8",
+    "step80_integrity_sha256": "8bcd41161bc6621ed6f6af3b19e47e735176e2aac31341937cbe310f6c2ecc00",
+    "step80_report_sha256": "6b342cb983b859e6e05cdb14cc39d4bdbbbc3c6b6bc913e53f39d418d4cdbeaf",
+    "train_csv_sha256": "833460b1b7d2368f93987f8cc46b275036105a5c78a0b41e7b8488401819e5c2",
+    "train_n": 12556
+  },
+  "interpretation": "Development-only out-of-fold probabilities, not independent calibration evaluation.",
+  "model": "xlm-roberta-base",
+  "next_stage": "Train matching five-fold image OOF models before a shared fusion calibration experiment.",
+  "no_training_on_own_held_out_event": true,
+  "oof_record_count": 12556,
+  "stage": 81,
+  "status": "TEXT_OOF_ALL_FIVE_FOLDS_COMPLETE",
+  "test_records_read": false,
+  "validation_records_read": false
+}

@@ -1,0 +1,248 @@
+{
+  "accumulation_steps": 2,
+  "batch_size": 8,
+  "best_epoch": 3,
+  "best_validation_metrics": {
+    "accuracy": 0.5508436944937833,
+    "confusion_matrix": [
+      [
+        26,
+        12,
+        2,
+        0,
+        18,
+        29,
+        10,
+        0
+      ],
+      [
+        22,
+        273,
+        7,
+        0,
+        58,
+        195,
+        45,
+        0
+      ],
+      [
+        2,
+        2,
+        25,
+        0,
+        4,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        32,
+        131,
+        11,
+        0,
+        786,
+        478,
+        207,
+        0
+      ],
+      [
+        38,
+        129,
+        9,
+        0,
+        278,
+        953,
+        79,
+        0
+      ],
+      [
+        11,
+        33,
+        1,
+        0,
+        54,
+        79,
+        418,
+        0
+      ],
+      [
+        3,
+        12,
+        3,
+        0,
+        2,
+        16,
+        2,
+        0
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "affected_individuals",
+      "infrastructure_and_utility_damage",
+      "injured_or_dead_people",
+      "missing_or_found_people",
+      "not_humanitarian",
+      "other_relevant_information",
+      "rescue_volunteering_or_donation_effort",
+      "vehicle_damage"
+    ],
+    "macro_f1": 0.3705106418480949,
+    "per_class": {
+      "affected_individuals": {
+        "f1": 0.22413793103448276,
+        "precision": 0.1925925925925926,
+        "recall": 0.26804123711340205,
+        "support": 97
+      },
+      "infrastructure_and_utility_damage": {
+        "f1": 0.45805369127516776,
+        "precision": 0.46114864864864863,
+        "recall": 0.455,
+        "support": 600
+      },
+      "injured_or_dead_people": {
+        "f1": 0.5263157894736842,
+        "precision": 0.43103448275862066,
+        "recall": 0.6756756756756757,
+        "support": 37
+      },
+      "missing_or_found_people": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 5
+      },
+      "not_humanitarian": {
+        "f1": 0.5519662921348315,
+        "precision": 0.6533665835411472,
+        "recall": 0.4778115501519757,
+        "support": 1645
+      },
+      "other_relevant_information": {
+        "f1": 0.588453226304415,
+        "precision": 0.5436394751853965,
+        "recall": 0.6413189771197847,
+        "support": 1486
+      },
+      "rescue_volunteering_or_donation_effort": {
+        "f1": 0.6151582045621781,
+        "precision": 0.5478374836173001,
+        "recall": 0.7013422818791947,
+        "support": 596
+      },
+      "vehicle_damage": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 38
+      }
+    },
+    "weighted_f1": 0.5473151893994647
+  },
+  "cautions": [
+    "Only prospective event split: test event is not truly blind.",
+    "Not cross-lingual evidence; training data is predominantly English.",
+    "No image encoder, fusion or uncertainty calibration implemented.",
+    "Near-duplicate semantic leakage is not conclusively excluded.",
+    "Sri Lanka test partition was not loaded or scored."
+  ],
+  "created_utc": "2026-11-22T01:13:24.536022+00:00",
+  "environment": {
+    "device": "cuda",
+    "gpu": "Quadro P5200 with Max-Q Design",
+    "python": "3.11.14",
+    "torch": "2.3.1+cu121",
+    "transformers": "4.42.3"
+  },
+  "epochs_completed": 4,
+  "epochs_requested": 4,
+  "labels": [
+    "affected_individuals",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "rescue_volunteering_or_donation_effort",
+    "vehicle_damage"
+  ],
+  "learning_rate": 2e-05,
+  "max_length": 128,
+  "model_name": "xlm-roberta-base",
+  "note": "Text-only, English-dominant; no cross-lingual claim. Validation-selected checkpoint.",
+  "patience": 2,
+  "provenance": {
+    "lock_dir": "E:\\Flood_AI\\results\\step73_crisismmd_event_lock",
+    "reserved_test_event": "srilanka_floods",
+    "step73_report_sha256": "c85f61066f6d63b35f56166313c637db13f5704ceaaec3eb147614a901191db8",
+    "train_count": 12556,
+    "train_csv_sha256": "833460b1b7d2368f93987f8cc46b275036105a5c78a0b41e7b8488401819e5c2",
+    "train_label_counts": {
+      "affected_individuals": 456,
+      "infrastructure_and_utility_damage": 1809,
+      "injured_or_dead_people": 279,
+      "missing_or_found_people": 23,
+      "not_humanitarian": 4631,
+      "other_relevant_information": 2925,
+      "rescue_volunteering_or_donation_effort": 2299,
+      "vehicle_damage": 134
+    },
+    "training_events": [
+      "california_wildfires",
+      "hurricane_harvey",
+      "hurricane_maria",
+      "iraq_iran_earthquake",
+      "mexico_earthquake"
+    ],
+    "validation_count": 4504,
+    "validation_csv_sha256": "7b2d3569c14ec25076c115d03a6c5f0cfb4886477d85579508a283b69b7b29c9",
+    "validation_event": "hurricane_irma",
+    "validation_label_counts": {
+      "affected_individuals": 97,
+      "infrastructure_and_utility_damage": 600,
+      "injured_or_dead_people": 37,
+      "missing_or_found_people": 5,
+      "not_humanitarian": 1645,
+      "other_relevant_information": 1486,
+      "rescue_volunteering_or_donation_effort": 596,
+      "vehicle_damage": 38
+    }
+  },
+  "reserved_test_accessed": false,
+  "seconds_elapsed": 2854.82,
+  "seed": 42,
+  "stage": 74,
+  "status": "TRAINING_COMPLETE",
+  "train_label_counts": {
+    "affected_individuals": 456,
+    "infrastructure_and_utility_damage": 1809,
+    "injured_or_dead_people": 279,
+    "missing_or_found_people": 23,
+    "not_humanitarian": 4631,
+    "other_relevant_information": 2925,
+    "rescue_volunteering_or_donation_effort": 2299,
+    "vehicle_damage": 134
+  },
+  "training_performed": true,
+  "validation_label_counts": {
+    "affected_individuals": 97,
+    "infrastructure_and_utility_damage": 600,
+    "injured_or_dead_people": 37,
+    "missing_or_found_people": 5,
+    "not_humanitarian": 1645,
+    "other_relevant_information": 1486,
+    "rescue_volunteering_or_donation_effort": 596,
+    "vehicle_damage": 38
+  },
+  "weight_decay": 0.01
+}

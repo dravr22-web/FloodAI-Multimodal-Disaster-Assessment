@@ -1,0 +1,71 @@
+{
+  "caveat": "No human decisions are invented or inferred. Screening flags are not final leakage findings.",
+  "confirmed_shared_content_pairs": 0,
+  "created_utc": "2026-11-22T14:42:54.361370+00:00",
+  "final_test_authorized": false,
+  "flagged_records": 322,
+  "flagged_test_records": 12,
+  "gates": [
+    {
+      "detail": "521 source-anchored pairs read",
+      "gate": "step90_review_queue",
+      "status": "PASS"
+    },
+    {
+      "detail": "521 pending pairs",
+      "gate": "human_review_complete",
+      "status": "BLOCKED"
+    },
+    {
+      "detail": "46 pending or uncertain test-related pairs",
+      "gate": "test_related_decisions_resolved",
+      "status": "BLOCKED"
+    },
+    {
+      "detail": "Original test n=1022; no sample dropped",
+      "gate": "complete_original_test_retained",
+      "status": "PASS"
+    },
+    {
+      "detail": "Historically publisher-label-exposed; nonblind metadata/content access",
+      "gate": "test_history_blinding",
+      "status": "CAUTION"
+    },
+    {
+      "detail": "Immutable candidate flags only; not outcome-conditioned",
+      "gate": "predefined_sensitivity_inventories",
+      "status": "PASS"
+    },
+    {
+      "detail": "Separate explicit protocol approval and independent evaluation still required",
+      "gate": "independent_evaluation_authorization",
+      "status": "BLOCKED"
+    }
+  ],
+  "inference_performed": false,
+  "input_candidate_pairs": 521,
+  "model_training_performed": false,
+  "original_test_size": 1022,
+  "pending_pairs": 521,
+  "reviewed_pairs": 0,
+  "source_sha256": {
+    "results/step87_crisismmd_one_time_protocol_lock/step87_report.json": "b033638ad64616886f74a7aa13cd1e8502aba931159faf444c1245765d34d52d",
+    "results/step89_crisismmd_duplicate_adjudication/step89_integrity.json": "a23a3cc9eb49f21ada0964ac4083d8bc4abe3384710e1949de0dbe3489920c7f",
+    "results/step89_crisismmd_duplicate_adjudication/step89_pair_adjudication_queue.csv": "2755e54234605faa2199d3403ed18be052cae67d8a823e44652e217ec43df63b",
+    "results/step89_crisismmd_duplicate_adjudication/step89_report.json": "7b8449c6e13fa3cdc64d36e009239a46f4d43e9fe846d950a579b859d30cf160",
+    "results/step90_crisismmd_human_duplicate_review/step90_integrity.json": "dd57b2e2c88ad0ef98fe2c620393989ed9935fd65f4bfcd0030068ce61801a6d",
+    "results/step90_crisismmd_human_duplicate_review/step90_report.json": "c0f84df79cd3c71f7da396be04779cd3d9634fac987853d67f37c599c7972142",
+    "results/step90_crisismmd_human_duplicate_review/step90_review_finalization/step90_review_summary.json": "5c0d03325fa8113cde88b0a154e7a104353c335d1e66da84d923505a78183cf2",
+    "results/step90_crisismmd_human_duplicate_review/step90_review_finalization/step90_review_summary_integrity.json": "5a44faca5122e3643b134c82c51d13bc5afd415413d98bd3f81f1b215da7e9eb",
+    "results/step90_crisismmd_human_duplicate_review/step90_review_finalization/step90_reviewed_decisions.csv": "e888285f9b65c325320ade63913f6dfc34d7e042a37b9ddb61c788208ac14989"
+  },
+  "stage": 91,
+  "status": "CONTAMINATION_HANDLING_PLAN_FROZEN_REVIEW_PENDING",
+  "test_content_read": false,
+  "test_literal_flag_records": 4,
+  "test_ready_for_confirmatory_claim": false,
+  "test_records_excluded": 0,
+  "test_related_pairs": 46,
+  "test_related_unresolved_pairs": 46,
+  "validation_test_labels_read": false
+}

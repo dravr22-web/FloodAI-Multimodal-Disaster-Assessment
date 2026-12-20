@@ -1,0 +1,437 @@
+{
+  "analysis": "Temperature stability; ECE/NLL/Brier event deltas; descriptive top-confidence risk coverage; confidence-bin audit",
+  "created_utc": "2026-11-22T13:57:00.984895+00:00",
+  "event_deltas": [
+    {
+      "brier_after": 0.7128237672867557,
+      "brier_before": 0.7627569921030217,
+      "brier_delta": -0.04993322481626605,
+      "classification_unchanged": true,
+      "ece_after": 0.12346472882848508,
+      "ece_before": 0.2252559205549402,
+      "ece_delta": -0.10179119172645512,
+      "event": "california_wildfires",
+      "model": "text",
+      "n": 1589,
+      "nll_after": 1.4764297323158613,
+      "nll_before": 1.5925625092238707,
+      "nll_delta": -0.11613277690800938,
+      "temperature": 1.3457384000165369
+    },
+    {
+      "brier_after": 0.5973063676558403,
+      "brier_before": 0.6275534395590959,
+      "brier_delta": -0.030247071903255596,
+      "classification_unchanged": true,
+      "ece_after": 0.03851444741874415,
+      "ece_before": 0.15152615712313935,
+      "ece_delta": -0.1130117097043952,
+      "event": "hurricane_harvey",
+      "model": "text",
+      "n": 4434,
+      "nll_after": 1.22903163886192,
+      "nll_before": 1.289039063153785,
+      "nll_delta": -0.0600074242918649,
+      "temperature": 1.3805129622315708
+    },
+    {
+      "brier_after": 0.581402016668731,
+      "brier_before": 0.5978561770247649,
+      "brier_delta": -0.016454160356033865,
+      "classification_unchanged": true,
+      "ece_after": 0.04605054489457488,
+      "ece_before": 0.1174327849139596,
+      "ece_delta": -0.07138224001938473,
+      "event": "hurricane_maria",
+      "model": "text",
+      "n": 4556,
+      "nll_after": 1.1963629217667093,
+      "nll_before": 1.2009848821517042,
+      "nll_delta": -0.00462196038499485,
+      "temperature": 1.4684902464913712
+    },
+    {
+      "brier_after": 0.6776867226600687,
+      "brier_before": 0.7046558668274027,
+      "brier_delta": -0.02696914416733398,
+      "classification_unchanged": true,
+      "ece_after": 0.07200268809134122,
+      "ece_before": 0.15546196307068674,
+      "ece_delta": -0.08345927497934552,
+      "event": "iraq_iran_earthquake",
+      "model": "text",
+      "n": 597,
+      "nll_after": 1.444560150419239,
+      "nll_before": 1.526335163692071,
+      "nll_delta": -0.0817750132728321,
+      "temperature": 1.372816202242873
+    },
+    {
+      "brier_after": 0.6864270624652047,
+      "brier_before": 0.7314943660650378,
+      "brier_delta": -0.04506730359983313,
+      "classification_unchanged": true,
+      "ece_after": 0.10355667114538869,
+      "ece_before": 0.20949731071818845,
+      "ece_delta": -0.10594063957279976,
+      "event": "mexico_earthquake",
+      "model": "text",
+      "n": 1380,
+      "nll_after": 1.4568020187782824,
+      "nll_before": 1.5814266807307333,
+      "nll_delta": -0.12462466195245092,
+      "temperature": 1.3470458741207194
+    },
+    {
+      "brier_after": 0.7221671906496306,
+      "brier_before": 0.7672323635755441,
+      "brier_delta": -0.0450651729259135,
+      "classification_unchanged": true,
+      "ece_after": 0.10769576157339633,
+      "ece_before": 0.21208893492259284,
+      "ece_delta": -0.10439317334919651,
+      "event": "california_wildfires",
+      "model": "image",
+      "n": 1589,
+      "nll_after": 1.514184167303922,
+      "nll_before": 1.6553754508332077,
+      "nll_delta": -0.14119128352928567,
+      "temperature": 1.387197281801024
+    },
+    {
+      "brier_after": 0.6200012237016651,
+      "brier_before": 0.6393168787922324,
+      "brier_delta": -0.01931565509056732,
+      "classification_unchanged": true,
+      "ece_after": 0.02035187652332868,
+      "ece_before": 0.1163272852154488,
+      "ece_delta": -0.09597540869212012,
+      "event": "hurricane_harvey",
+      "model": "image",
+      "n": 4434,
+      "nll_after": 1.2797550805958917,
+      "nll_before": 1.3337411897221172,
+      "nll_delta": -0.05398610912622548,
+      "temperature": 1.4562002980090396
+    },
+    {
+      "brier_after": 0.5766136664861917,
+      "brier_before": 0.583416754903739,
+      "brier_delta": -0.006803088417547287,
+      "classification_unchanged": true,
+      "ece_after": 0.05211110523761503,
+      "ece_before": 0.08150951259780506,
+      "ece_delta": -0.029398407360190032,
+      "event": "hurricane_maria",
+      "model": "image",
+      "n": 4556,
+      "nll_after": 1.1834028561370153,
+      "nll_before": 1.2098665348434028,
+      "nll_delta": -0.02646367870638744,
+      "temperature": 1.5074011391443003
+    },
+    {
+      "brier_after": 0.717828895470489,
+      "brier_before": 0.7569194705392869,
+      "brier_delta": -0.03909057506879787,
+      "classification_unchanged": true,
+      "ece_after": 0.06918323937464355,
+      "ece_before": 0.1723586315877722,
+      "ece_delta": -0.10317539221312866,
+      "event": "iraq_iran_earthquake",
+      "model": "image",
+      "n": 597,
+      "nll_after": 1.5363063151918914,
+      "nll_before": 1.6712677562626805,
+      "nll_delta": -0.1349614410707891,
+      "temperature": 1.4191974799321898
+    },
+    {
+      "brier_after": 0.6463953847718089,
+      "brier_before": 0.6697297181538694,
+      "brier_delta": -0.02333433338206048,
+      "classification_unchanged": true,
+      "ece_after": 0.03824788242918046,
+      "ece_before": 0.12303962102891307,
+      "ece_delta": -0.0847917385997326,
+      "event": "mexico_earthquake",
+      "model": "image",
+      "n": 1380,
+      "nll_after": 1.343248437698133,
+      "nll_before": 1.419602677291591,
+      "nll_delta": -0.076354239593458,
+      "temperature": 1.4272558252829597
+    },
+    {
+      "brier_after": 0.6745633141180591,
+      "brier_before": 0.6768601676125067,
+      "brier_delta": -0.002296853494447526,
+      "classification_unchanged": true,
+      "ece_after": 0.11401386937125302,
+      "ece_before": 0.12122473866482299,
+      "ece_delta": -0.007210869293569969,
+      "event": "california_wildfires",
+      "model": "fusion",
+      "n": 1589,
+      "nll_after": 1.338167481527325,
+      "nll_before": 1.3422246114233245,
+      "nll_delta": -0.0040571298959994895,
+      "temperature": 1.0233145959855146
+    },
+    {
+      "brier_after": 0.5617573148783164,
+      "brier_before": 0.5633155925798449,
+      "brier_delta": -0.0015582777015284988,
+      "classification_unchanged": true,
+      "ece_after": 0.06443926728631048,
+      "ece_before": 0.06725969397132009,
+      "ece_delta": -0.0028204266850096055,
+      "event": "hurricane_harvey",
+      "model": "fusion",
+      "n": 4434,
+      "nll_after": 1.113796764360436,
+      "nll_before": 1.1154669422436745,
+      "nll_delta": -0.0016701778832384218,
+      "temperature": 1.0288393141253014
+    },
+    {
+      "brier_after": 0.5289200172285208,
+      "brier_before": 0.5285770360607251,
+      "brier_delta": 0.0003429811677956307,
+      "classification_unchanged": true,
+      "ece_after": 0.037405627304673165,
+      "ece_before": 0.043381413191567776,
+      "ece_delta": -0.005975785886894611,
+      "event": "hurricane_maria",
+      "model": "fusion",
+      "n": 4556,
+      "nll_after": 1.0394716955191035,
+      "nll_before": 1.0276333714659962,
+      "nll_delta": 0.011838324053107252,
+      "temperature": 1.1135527734801935
+    },
+    {
+      "brier_after": 0.6367876018251897,
+      "brier_before": 0.6384439273976865,
+      "brier_delta": -0.0016563255724968418,
+      "classification_unchanged": true,
+      "ece_after": 0.0733765912545353,
+      "ece_before": 0.08250995129721009,
+      "ece_delta": -0.009133360042674787,
+      "event": "iraq_iran_earthquake",
+      "model": "fusion",
+      "n": 597,
+      "nll_after": 1.299656707619577,
+      "nll_before": 1.3022319734112493,
+      "nll_delta": -0.002575265791672221,
+      "temperature": 1.0442983750043484
+    },
+    {
+      "brier_after": 0.6258306822151296,
+      "brier_before": 0.628720809275133,
+      "brier_delta": -0.0028901270600033557,
+      "classification_unchanged": true,
+      "ece_after": 0.09369132304492432,
+      "ece_before": 0.10675320692166498,
+      "ece_delta": -0.013061883876740663,
+      "event": "mexico_earthquake",
+      "model": "fusion",
+      "n": 1380,
+      "nll_after": 1.240302572651108,
+      "nll_before": 1.2438750767253695,
+      "nll_delta": -0.003572504074261351,
+      "temperature": 1.0361706322595017
+    }
+  ],
+  "events": [
+    "california_wildfires",
+    "hurricane_harvey",
+    "hurricane_maria",
+    "iraq_iran_earthquake",
+    "mexico_earthquake"
+  ],
+  "fusion_weight_modified": false,
+  "limitations": [
+    "OOF base models overlap in training histories across events; temperature assessment is not fully nested independent validation.",
+    "Fusion alpha 0.75 was chosen on Hurricane Irma; these OOF results are retrospective and must not be called independent confirmation.",
+    "Risk-coverage uses within-sample confidence rankings; it does not define a transferable abstention threshold or prove deployment risk.",
+    "Five disaster events are too few for strong across-event uncertainty generalization claims.",
+    "Step84 OOF temperature fits have not been validated for original all-development training checkpoints.",
+    "A single scalar temperature preserves argmax and thus cannot recover unpredicted rare classes.",
+    "No validation or Sri Lanka test records accessed. No cross-lingual or attention-based multimodal model evaluated."
+  ],
+  "model_inference_performed": false,
+  "models": [
+    "text",
+    "image",
+    "fusion"
+  ],
+  "n": 12556,
+  "no_classification_model_training": true,
+  "no_new_fits": true,
+  "prediction_change": [
+    {
+      "argmax_changes": 0,
+      "model": "text"
+    },
+    {
+      "argmax_changes": 0,
+      "model": "image"
+    },
+    {
+      "argmax_changes": 0,
+      "model": "fusion"
+    }
+  ],
+  "results": {
+    "fusion": {
+      "argmax_changes": 0,
+      "events_brier_improved": 4,
+      "events_ece_improved": 5,
+      "events_nll_improved": 4,
+      "pooled_after": {
+        "accuracy": 0.5442019751513221,
+        "brier_multiclass": 0.5747277141242202,
+        "ece_10_bins": 0.05066486333259047,
+        "macro_f1": 0.36093283990929614,
+        "mean_top_confidence": 0.5853873207313572,
+        "n": 12556,
+        "nll": 1.1379634143687118,
+        "weighted_f1": 0.5377429770223896
+      },
+      "pooled_before": {
+        "accuracy": 0.5442019751513221,
+        "brier_multiclass": 0.5758406229359725,
+        "ece_10_bins": 0.062100494102107155,
+        "macro_f1": 0.36093283990929614,
+        "mean_top_confidence": 0.604210272218954,
+        "n": 12556,
+        "nll": 1.1352861630986555,
+        "weighted_f1": 0.5377429770223896
+      },
+      "temperature_coefficient_of_variation": 0.03508195701842654,
+      "temperature_max": 1.1135527734801935,
+      "temperature_mean": 1.049235138170972,
+      "temperature_min": 1.0233145959855146,
+      "temperature_range": 0.090238177494679,
+      "temperature_sd_sample": 0.03680922201953687
+    },
+    "image": {
+      "argmax_changes": 0,
+      "events_brier_improved": 5,
+      "events_ece_improved": 5,
+      "events_nll_improved": 5,
+      "pooled_after": {
+        "accuracy": 0.5225390251672507,
+        "brier_multiclass": 0.6247396016189483,
+        "ece_10_bins": 0.013762386661216536,
+        "macro_f1": 0.28109874779541505,
+        "mean_top_confidence": 0.5216004031616589,
+        "n": 12556,
+        "nll": 1.2936376071966662,
+        "weighted_f1": 0.49490975657933595
+      },
+      "pooled_before": {
+        "accuracy": 0.5225390251672507,
+        "brier_multiclass": 0.6441556177597982,
+        "ece_10_bins": 0.11894218779097641,
+        "macro_f1": 0.28109874779541505,
+        "mean_top_confidence": 0.6412996763173223,
+        "n": 12556,
+        "nll": 1.354981722244313,
+        "weighted_f1": 0.49490975657933595
+      },
+      "temperature_coefficient_of_variation": 0.031429637734498854,
+      "temperature_max": 1.5074011391443003,
+      "temperature_mean": 1.4394504048339027,
+      "temperature_min": 1.387197281801024,
+      "temperature_range": 0.12020385734327621,
+      "temperature_sd_sample": 0.04524140476070728
+    },
+    "text": {
+      "argmax_changes": 0,
+      "events_brier_improved": 5,
+      "events_ece_improved": 5,
+      "events_nll_improved": 5,
+      "pooled_after": {
+        "accuracy": 0.520786874800892,
+        "brier_multiclass": 0.619771368905498,
+        "ece_10_bins": 0.034361950486471234,
+        "macro_f1": 0.35232805999066213,
+        "mean_top_confidence": 0.5551488252873633,
+        "n": 12556,
+        "nll": 1.283768062969664,
+        "weighted_f1": 0.5161289413592679
+      },
+      "pooled_before": {
+        "accuracy": 0.520786874800892,
+        "brier_multiclass": 0.6489779652474732,
+        "ece_10_bins": 0.15501253070435647,
+        "macro_f1": 0.35232805999066213,
+        "mean_top_confidence": 0.6757994055052485,
+        "n": 12556,
+        "nll": 1.3389183711688717,
+        "weighted_f1": 0.5161289413592679
+      },
+      "temperature_coefficient_of_variation": 0.03633491918745673,
+      "temperature_max": 1.4684902464913712,
+      "temperature_mean": 1.3829207370206142,
+      "temperature_min": 1.3457384000165369,
+      "temperature_range": 0.12275184647483428,
+      "temperature_sd_sample": 0.05024831322230212
+    }
+  },
+  "source_sha256": {
+    "step84_files_sha256": {
+      "STEP84_REVIEW.md": "396da19c68ce9d2e25c4b447a9dd85ec895345e47aaf4990e8e3d30a46ccdb68",
+      "step84_calibrated_development_oof_probabilities.csv": "5b77c644852d49fa6e7ae5fe22d0480204a4a725ca5e7c74ece2bf3e4b388b7b",
+      "step84_fold_calibration_metrics.csv": "e5601550176d9f69b78f5dc183f234b8e5593ea82c7af66a206e9b70dcc61786",
+      "step84_report.json": "307a06519ec445b62de6ef024e488019d80668c65612fd401760a62e3833d0a3"
+    },
+    "step84_integrity_sha256": "7550ec3c8c3a545cd7401a9d77565bfa99e8da6b187c9c555f4b67d5d4996216",
+    "step84_report_sha256": "307a06519ec445b62de6ef024e488019d80668c65612fd401760a62e3833d0a3",
+    "upstream": {
+      "event_counts": {
+        "california_wildfires": 1589,
+        "hurricane_harvey": 4434,
+        "hurricane_maria": 4556,
+        "iraq_iran_earthquake": 597,
+        "mexico_earthquake": 1380
+      },
+      "step83_integrity_sha256": "575cb6cd695686b0f49d2ddefa2e820d8e21dc11e9d685f76407240f23190e7b",
+      "step83_report_sha256": "7f23578da81347071c12b070447328f6e4eb397412e7a50605690f05f4a592db",
+      "step83_upstream": {
+        "oof_n": 12556,
+        "step81": {
+          "integrity_sha256": "3b64e99557cbd809c0e142b60822125dfbf82ce0316dc4466c11815633e6ea41",
+          "probabilities_sha256": "1a2867a34d63ed7b4cad2a586058851528f5a106b5cfa04f441b566c304f69da",
+          "report_sha256": "efa9d3b882134ef2d6a062e80b7066e60b5699880a43c6df3b8d5fef80999c19"
+        },
+        "step82": {
+          "integrity_sha256": "a91c8173fc489784906672fc6589ac967c15511fb5a2d110a1a8d5d78b236508",
+          "probabilities_sha256": "73c9a1edda938301bc873514205842696271c15bd6667863ac3b7aeacc95c28c",
+          "report_sha256": "84d274ae23db10cdd60d1ec2904d79dd9d49ff520aab0b3b7405deda473a992e"
+        },
+        "text_weight": 0.75,
+        "train_manifest_sha256": "833460b1b7d2368f93987f8cc46b275036105a5c78a0b41e7b8488401819e5c2",
+        "training_event_counts": {
+          "california_wildfires": 1589,
+          "hurricane_harvey": 4434,
+          "hurricane_maria": 4556,
+          "iraq_iran_earthquake": 597,
+          "mexico_earthquake": 1380
+        }
+      }
+    }
+  },
+  "stage": 85,
+  "status": "CALIBRATION_ROBUSTNESS_READ_ONLY_COMPLETE",
+  "test_records_read": false,
+  "transfer_readiness": {
+    "fresh_independent_test_evaluation_performed": false,
+    "fusion_temperature_nll_pooled_improved": false,
+    "recommendation": "Keep uncalibrated fusion as primary probability baseline unless a fully independent evaluation supports calibration. Report Step84 temperature fits as exploratory diagnostics.",
+    "transfer_to_original_full_training_checkpoints_validated": false
+  },
+  "validation_records_read": false
+}

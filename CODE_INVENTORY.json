@@ -1,0 +1,730 @@
+[
+  {
+    "path": "scripts/spacenet8/step12_audit_pairs.py",
+    "source": "/mnt/data/flood_step12/step12_audit_pairs.py",
+    "sha256": "1aa36acfcefdf367c39a804335ba574c363e2abe96c02392e0560e2300afbada",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step13_build_pairs.py",
+    "source": "/mnt/data/flood_step13/step13_build_pairs.py",
+    "sha256": "d12757ea5c3dae825c44a3945eb09f6b9b702beac6914b23809a123eed85660a",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step17_validate_label_semantics.py",
+    "source": "/mnt/data/flood_step17/step17_validate_label_semantics.py",
+    "sha256": "9b25f75ef30bbd8a34b69f92cd1f917132e1758022d4d432a043e21578121922",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step20_fix_mapping_and_overlays.py",
+    "source": "/mnt/data/flood_step20/step20_fix_mapping_and_overlays.py",
+    "sha256": "1d1d67c8e16c12c1b016d4dbcbb4f9bbf1f8064d3e3be7ee3d12d235665d5116",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step23_geometry_debug.py",
+    "source": "/mnt/data/flood_step23/step23_geometry_debug.py",
+    "sha256": "a926415c4843619a12344dc86ca06e9875174675a87d86cc7eb4a88fea59a3eb",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step25_coregistration_audit.py",
+    "source": "/mnt/data/flood_step25/step25_coregistration_audit.py",
+    "sha256": "41105b701f2d5dc6b56817b51499b4bff4b3eebf00305c6626a2f866ec0657e2",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step26_align_prepost.py",
+    "source": "/mnt/data/flood_step26/step26_align_prepost.py",
+    "sha256": "b18aba52c3652dfe4df3e2d95c9834c6a9ed71cafa5c72797e8757d12afff317",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step28_residual_alignment_audit.py",
+    "source": "/mnt/data/flood_step28/step28_residual_alignment_audit.py",
+    "sha256": "5777b7cf820b6f9fecd44c602ab34d48d1dd9cae47c6710d2b69a63c934f7367",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step29_rasterize_audit.py",
+    "source": "/mnt/data/flood_step29/step29_rasterize_audit.py",
+    "sha256": "54002d90867a992d1bcb9def4712aa8b64b08cd6b48f128b1c79dbfe8137eee0",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step31_mask_quality_audit.py",
+    "source": "/mnt/data/flood_step31/step31_mask_quality_audit.py",
+    "sha256": "1ff3aa1d24cc68e29d3a4f160d350a6593a54a3b9f0c6b7f5162875442cf8929",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step32_supervision_eligibility.py",
+    "source": "/mnt/data/flood_step32/step32_supervision_eligibility.py",
+    "sha256": "c539cb48970185e9c00415a3e6361645cfebd7898676c8a6813b5c7f9c6344c1",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step33_spatial_split.py",
+    "source": "/mnt/data/flood_step33/step33_spatial_split.py",
+    "sha256": "c55655305c635e1d008a10d400f020e0d23c7303999ed08e23963f4fd1eebf42",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step34_geographic_diagnostics.py",
+    "source": "/mnt/data/flood_step34/step34_geographic_diagnostics.py",
+    "sha256": "be45b78642d676e2ec4fafda47a2e6f270264f027c7c3dd05dd6b669865a42f4",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step35_group_coverage_audit.py",
+    "source": "/mnt/data/flood_step35/step35_group_coverage_audit.py",
+    "sha256": "2fbfcfd35aa80fe47bc1c31bb5c6abac107bc36d32144a497744c2fe088bc4db",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step36_label_acquisition_audit.py",
+    "source": "/mnt/data/flood_step36/step36_label_acquisition_audit.py",
+    "sha256": "dff569eae2590f6ef76a345c89e5bde95440dda6367eb3da0545cfdacd2d2763",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step37_official_label_audit.py",
+    "source": "/mnt/data/flood_next/step37_official_label_audit.py",
+    "sha256": "861a4a61ed59509f6dee1b75fc09407245070f988884750fe50f76294ac082c8",
+    "track": "SpaceNet8",
+    "provenance": "corrected version"
+  },
+  {
+    "path": "scripts/spacenet8/step38_prepare_tiles.py",
+    "source": "/mnt/data/flood_step38/step38_prepare_tiles.py",
+    "sha256": "207491e15fb32b4f7cdde3ecb1dec3fb00bbcc698374b0d6ae66d8309a966463",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step39_validate_tiles.py",
+    "source": "/mnt/data/flood_step39/step39_validate_tiles.py",
+    "sha256": "262e04ad0904bd29533c400c7fe336e358fa095d3903ef57411fc53220f9a79c",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step40_gpu_smoke_test.py",
+    "source": "/mnt/data/flood_step40/step40_gpu_smoke_test.py",
+    "sha256": "ad3566418b30163dd40c34981a247d7f3885743f545c867c0bce22ec352ebbfc",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step41_siamese_swin_gpu_test.py",
+    "source": "/mnt/data/flood_step41/step41_siamese_swin_gpu_test.py",
+    "sha256": "f03e2c95c024f5226b1cc0a1ad1ffd46f8ea7830331f52fd6cc44a1674855daa",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step42_pretrained_512_gpu_test.py",
+    "source": "/mnt/data/flood_step42/step42_pretrained_512_gpu_test.py",
+    "sha256": "439c054bb7872e92e100545c4e5665da6d2ce5dc44f9ddfb00457f75fd683a91",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step43_training_pipeline_check.py",
+    "source": "/mnt/data/flood_step43/step43_training_pipeline_check.py",
+    "sha256": "854ca9f444e18935e7466d3a393d0fae227216e1cea7e190d2f816c0c4bbc146",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step44_epoch_pipeline.py",
+    "source": "/mnt/data/flood_step44/step44_epoch_pipeline.py",
+    "sha256": "b99c068d8da8ce7bbad4bfffb9c1c70899d6a4c22161e721b65d1572853c05d0",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step45_protocol_gate.py",
+    "source": "/mnt/data/flood_step45/step45_protocol_gate.py",
+    "sha256": "45fd3eaf3bb3a90b210efeb22aeea893ef6518c14847ffe0819d91b081fdf9e1",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step46_acquisition_provenance.py",
+    "source": "/mnt/data/flood_step46/step46_acquisition_provenance.py",
+    "sha256": "6e847419dabe00ea6e8f965f3e94640bc5929fb0fa7edbc98220296783b2e201",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step47_protocol_lock.py",
+    "source": "/mnt/data/step47_protocol_lock_FIXED.py",
+    "sha256": "3bfb860545e41ea3d8a96bcc0b8d978dbb3f6b13733658a5933e9883bb029f2c",
+    "track": "SpaceNet8",
+    "provenance": "corrected version"
+  },
+  {
+    "path": "scripts/spacenet8/step48_exploratory_train.py",
+    "source": "/mnt/data/flood_step48_fixed/step48_exploratory_train_FIXED.py",
+    "sha256": "70a849b8631e9aced93f6a69690408f228a44e004b8199db199e538108803c87",
+    "track": "SpaceNet8",
+    "provenance": "corrected version"
+  },
+  {
+    "path": "scripts/spacenet8/step49_training_diagnostics.py",
+    "source": "/mnt/data/flood_step49/step49_training_diagnostics.py",
+    "sha256": "4371e79065557c3a206939c3a23746a38789e26784708f5009110aa6a3161b0e",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step50_full_validation.py",
+    "source": "/mnt/data/flood_step50/step50_full_validation.py",
+    "sha256": "7a070c685acec393689552028d16c8cc00315ce873a740d881735b7bf4d2add4",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step51_balanced_dice_train.py",
+    "source": "/mnt/data/flood_step51_fixed/step51_balanced_dice_train_FIXED.py",
+    "sha256": "bd89fed5d286329dcd28b08dc22b8e1d2d841a050f570ae6e93a6cb8e543cbae",
+    "track": "SpaceNet8",
+    "provenance": "corrected version"
+  },
+  {
+    "path": "scripts/spacenet8/step52_compare_experiments.py",
+    "source": "/mnt/data/flood_step52/step52_compare_experiments.py",
+    "sha256": "6224303e0c922f3ba1c87288888bda1cc484a9946fc4ecfd138b00ea5cf80452",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step53_full_validation.py",
+    "source": "/mnt/data/flood_step53/step53_full_validation.py",
+    "sha256": "b68f73b21fea78b47048a6aa633f1b063b268420cf75c0619f6ea4b39bf09184",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step54_paired_source_bootstrap.py",
+    "source": "/mnt/data/flood_step54/step54_paired_source_bootstrap.py",
+    "sha256": "72ef0b843649a49b27d825ef3443b1d88a8e0de21b68666e681d1102a7e1d35d",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step55_conflict_resolution.py",
+    "source": "/mnt/data/flood_step55/step55_conflict_resolution.py",
+    "sha256": "61bdb95420e3d5c359af9745a096f4d1e98ce3c27644793e04127669aa2bb66c",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step56_status_aware.py",
+    "source": "/mnt/data/flood_step56/step56_status_aware.py",
+    "sha256": "ca8539601a12a96ce421aa94424b6580248b5e2699228d1f9f69269196a79eda",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step57_protocol_freeze.py",
+    "source": "/mnt/data/flood_step57/step57_protocol_freeze.py",
+    "sha256": "72e0c96512c37379ef1dc17e664ceccec9f62b0ab5a6c55b86aa0efb25b07c2b",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step58_independent_audit.py",
+    "source": "/mnt/data/flood_step58/step58_independent_audit.py",
+    "sha256": "873d3a391a3232cdee9c7170575d387a304674a23e35d1f0e649a9909c86e92c",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step59_scientific_readiness.py",
+    "source": "/mnt/data/flood_step59/step59_scientific_readiness.py",
+    "sha256": "42191e73ac975be7a464fa7cdf2b9fd565c3f1487655a3406f89cbd0676c23ec",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step60_numerical_overlap_audit.py",
+    "source": "/mnt/data/flood_step60/step60_numerical_overlap_audit.py",
+    "sha256": "88cca650ffc2ed94d0dbaf30b0e5c7aa527ff9b4e4925692a7fc1f2617aade7e",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step61_scientific_review.py",
+    "source": "/mnt/data/flood_step61/step61_scientific_review.py",
+    "sha256": "c0ffaef83b23dd37d70499d74b4f443e28907a7773a786257453fd4387b52465",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step62_external_review_package.py",
+    "source": "/mnt/data/flood_step62/step62_external_review_package.py",
+    "sha256": "bd36168b59962dd90c1213dcbfb4c90999a36e2ba706dcad6418c71a9086800c",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step63_investigator_approval.py",
+    "source": "/mnt/data/flood_step63/step63_investigator_approval.py",
+    "sha256": "9fb0473134e4864db92558f40009ca29783d34331ffa276b2ccfa2621141e6e0",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step64_germany_external_evaluation.py",
+    "source": "/mnt/data/flood_step64/step64_germany_external_evaluation.py",
+    "sha256": "310be8563f3ca56e5236ad8893bbd5d8de378b694c20aa8804462055ef3b2f9c",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step65_external_failure_analysis.py",
+    "source": "/mnt/data/flood_step65/step65_external_failure_analysis.py",
+    "sha256": "bf350a4ef5b51c6542baa98ef5140df2b8a8c8b778953fdb100b96f93b55963f",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/spacenet8/step66_results_reporting.py",
+    "source": "/mnt/data/flood_step66/step66_results_reporting.py",
+    "sha256": "f46cc7e6c80869812f758c7ff154bbbfb49af1878aef1d75eb0ff95b33e7cb54",
+    "track": "SpaceNet8",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step69_dataset_inventory.py",
+    "source": "/mnt/data/flood_step69/step69_dataset_inventory.py",
+    "sha256": "744ffbddc6c191efca67d417c04aa142d4cb4228f8771bff9a7cf952a49493d9",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step70_crisismmd_acquire_verify.py",
+    "source": "/mnt/data/flood_step70/step70_crisismmd_acquire_verify.py",
+    "sha256": "e9dd2676338c07b9c3ec359f3fcf76c5fd53f20236bd5ac5f31e3e6d890f8ca2",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step71_crisismmd_pair_leakage_audit.py",
+    "source": "/mnt/data/flood_step71/step71_crisismmd_pair_leakage_audit.py",
+    "sha256": "8fc053f8d1a15ff535359dc6e57dab160193ae2f28a1a2001a0b4bca6cf637cb",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step72_crisismmd_recovery_split_feasibility.py",
+    "source": "/mnt/data/flood_step72/step72_crisismmd_recovery_split_feasibility.py",
+    "sha256": "ba5435101c433eb33afe3fd9eb8d5c4b3e92c6211d5898266768aff7528714df",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step73_unified_crisismmd_protocol.py",
+    "source": "/mnt/data/flood_step73/step73_unified_crisismmd_protocol.py",
+    "sha256": "492ec4c9d67a6a84f228a0ec0b0cf69d211a73c609463a3b73c76e536bd320bf",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step74_text_baseline.py",
+    "source": "/mnt/data/flood_step74/step74_text_baseline.py",
+    "sha256": "23e77eaf9eadb081abc9d7437ac0a9b2e12649fa9d4a5015b5e30bede01a5d01",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step75_image_baseline.py",
+    "source": "/mnt/data/flood_step75/step75_image_baseline.py",
+    "sha256": "a2050874432c7c8c458bc2a944f1c54882068cb7aa42fdef477729137dac7dca",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step76_paired_validation_audit.py",
+    "source": "/mnt/data/flood_step76/step76_paired_validation_audit.py",
+    "sha256": "c81a36beb60615972cacf4ffbc2a024ebcf4ef026f5e8b1cd6928cff08762036",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step77_frozen_probability_fusion.py",
+    "source": "/mnt/data/flood_step77/step77_frozen_probability_fusion.py",
+    "sha256": "29c16eee0aa761a2392f48a39f4c31d230c9597400844c47cce4641cc3f1873c",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step78_fusion_reliability_audit.py",
+    "source": "/mnt/data/flood_step78/step78_fusion_reliability_audit.py",
+    "sha256": "3f59adf6fe40827084a45a4763b8888c062536e4abc44f996f09c66337f4b105",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step79_frozen_provenance_calibration_readiness.py",
+    "source": "/mnt/data/flood_step79/step79_frozen_provenance_calibration_readiness.py",
+    "sha256": "dc3974842ac75c256b7ffc4a7da45a4246ca96ea40f60df3e9d3a0cbe64d8d28",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step80_development_calibration_protocol.py",
+    "source": "/mnt/data/flood_step80/step80_development_calibration_protocol.py",
+    "sha256": "9a628aadc10c23e7f6163197ed38e451589278f3112a2ab26c8584838fb2d9be",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step81_xlmr_oof_training.py",
+    "source": "/mnt/data/flood_step81/step81_xlmr_oof_training.py",
+    "sha256": "6810beb9b9d131739db1c823f312100e72a2a9e852731f1f6ff2091051896ab0",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step82_swin_oof_training.py",
+    "source": "/mnt/data/flood_step82_fixed/step82_swin_oof_training.py",
+    "sha256": "0ab8b992acce13ab19214cb8795a9aa78556908040217b07bd784004b0d5a47e",
+    "track": "CrisisMMD",
+    "provenance": "corrected version"
+  },
+  {
+    "path": "scripts/crisismmd/step83_matched_oof_analysis.py",
+    "source": "/mnt/data/flood_step83/step83_matched_oof_analysis.py",
+    "sha256": "2a66f4542cb2e1d4ca78a4b332421a6a0497feb017cd06b552e237102d374bfc",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step84_event_aware_temperature_calibration.py",
+    "source": "/mnt/data/flood_step84/step84_event_aware_temperature_calibration.py",
+    "sha256": "9a829518bd7634c49d8149bb64867d05d4fe4285fd877cb406e7899cc2bf8b26",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step85_calibration_robustness_audit.py",
+    "source": "/mnt/data/flood_step85/step85_calibration_robustness_audit.py",
+    "sha256": "69881c485dfb8d6717a55f4aaf42f66a69196ad4d27c162471ec329001366eb3",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step86_frozen_fusion_readiness.py",
+    "source": "/mnt/data/flood_step86/step86_frozen_fusion_readiness.py",
+    "sha256": "f9503ab8434f5f669f72af9a8f04eb92dcaed59bbc6d18f2070f946cc550310b",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step87_one_time_test_protocol_lock.py",
+    "source": "/mnt/data/flood_step87/step87_one_time_test_protocol_lock.py",
+    "sha256": "8ac2398f6e040462b9623d28a7c0c1e33673dbddf75c17ba6d49dd1ef9a224c5",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step88_cross_event_duplicate_audit.py",
+    "source": "/mnt/data/flood_step88/step88_cross_event_duplicate_audit.py",
+    "sha256": "ab03aa6de968c21f6f0f125858b1d25b407abe8d9cefa1f2cb09e700590e900d",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step89_duplicate_adjudication.py",
+    "source": "/mnt/data/flood_step89/step89_duplicate_adjudication.py",
+    "sha256": "446a6acc6c7c22cf34d8266bbfd65f625f8d24a0e9dfb17402dca4c1bd64c978",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step90_human_duplicate_review.py",
+    "source": "/mnt/data/flood_step90/step90_human_duplicate_review.py",
+    "sha256": "83388a032cdebaa4dc164606d90f2ee052da87faf0f28c8b54b9ca37ec40718b",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step91_contamination_protocol_lock.py",
+    "source": "/mnt/data/flood_step91/step91_contamination_protocol_lock.py",
+    "sha256": "5ec42e5b3d230235f64162ab04cef0552aed454ae4ee9f86f4ee4c944a1efa0a",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step92_review_decision_readiness.py",
+    "source": "/mnt/data/flood_step92/step92_review_decision_readiness.py",
+    "sha256": "ebaa916f538816c0528cf12dea3103ffbc1902a8dbe9377bf0511172a7e14aac",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step93_frozen_srilanka_evaluation.py",
+    "source": "/mnt/data/flood_step93/step93_frozen_srilanka_evaluation.py",
+    "sha256": "048bb79fb4e30726e6ede39559ed615c9e54d88f07cb7854ef01f5b874adefff",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step94_publication_results.py",
+    "source": "/mnt/data/flood_step94/step94_publication_results.py",
+    "sha256": "876aa456509cb1c0c523c06e79eec087f3611c7408eb3b9e5cbd4c5409549563",
+    "track": "CrisisMMD",
+    "provenance": "original stage source"
+  },
+  {
+    "path": "scripts/crisismmd/step70b_crisismmd_hf_recovery.py",
+    "source": "/mnt/data/flood_step70_recovery/step70b_crisismmd_hf_recovery.py",
+    "sha256": "442df01d3a5b3f80d5a1b3cb832743e081ef21869ba737bdd102d7f7829788d4",
+    "track": "CrisisMMD",
+    "provenance": "recovery variant"
+  },
+  {
+    "path": "scripts/crisismmd/step70c_crisismmd_compatible.py",
+    "source": "/mnt/data/flood_step70c/step70c_crisismmd_compatible.py",
+    "sha256": "4b304835e8d09b5cef675c2770177154d37e84d4e43105a01984697b9fcf7202",
+    "track": "CrisisMMD",
+    "provenance": "recovery variant"
+  },
+  {
+    "path": "scripts/manuscript/step95_manuscript_results_integration.py",
+    "source": "/mnt/data/flood_step95/step95_manuscript_results_integration.py",
+    "sha256": "6ac95343b8f4e6db558769574ef7cfa1588f41fd334e904e53d74314de650921",
+    "track": "manuscript",
+    "provenance": "generation script"
+  },
+  {
+    "path": "scripts/manuscript/step96_corrected_manuscript.py",
+    "source": "/mnt/data/flood_step96/step96_corrected_manuscript.py",
+    "sha256": "0930b396749f7d0e9ab1138a3ab42e5a1b6af095af055e0d7038d5b7b95c5331",
+    "track": "manuscript",
+    "provenance": "generation script"
+  },
+  {
+    "path": "scripts/manuscript/build_enhanced.py",
+    "source": "/mnt/data/flood_step97_enhanced/build_enhanced.py",
+    "sha256": "5af1bc148ce7734ac60320370827dc20f020c311e559a77c3abacd01238b0671",
+    "track": "manuscript",
+    "provenance": "generation script"
+  },
+  {
+    "path": "scripts/utilities/download_datasets.py",
+    "source": "/mnt/data/flood_multimodal_framework/scripts/download_datasets.py",
+    "sha256": "46904beee6185873cff3471ec1892b89fef6073c6c44c3857b63066b6abe7cce",
+    "track": "dataset",
+    "provenance": "earlier framework downloader; verify links before use"
+  },
+  {
+    "path": "scripts/spacenet8/step19_check_alignment.py",
+    "source": "/mnt/data/step19_check_alignment.py",
+    "sha256": "bbac35f95de0f98665d31b4b092d7451398757780305ebfed089f0c2574ba7be",
+    "track": "SpaceNet8",
+    "provenance": "original source"
+  },
+  {
+    "path": "archive/superseded/flood_step48/step48_exploratory_train.py",
+    "source": "/mnt/data/flood_step48/step48_exploratory_train.py",
+    "sha256": "ad1f19ea9c942138d9f35ac9b25264b86d5e75a4f6373d9274986e49bcb46708",
+    "track": "archive",
+    "provenance": "superseded; do not use for reproduced main result"
+  },
+  {
+    "path": "archive/superseded/flood_step51/step51_balanced_dice_train.py",
+    "source": "/mnt/data/flood_step51/step51_balanced_dice_train.py",
+    "sha256": "2bd3b2305550c94ce455a39a08d242433355b07dbe0a1c7804f5d3b2ffa9edd4",
+    "track": "archive",
+    "provenance": "superseded; do not use for reproduced main result"
+  },
+  {
+    "path": "archive/superseded/flood_step79/step79_frozen_provenance_calibration_readiness.py",
+    "source": "/mnt/data/flood_step79/step79_frozen_provenance_calibration_readiness.py",
+    "sha256": "dc3974842ac75c256b7ffc4a7da45a4246ca96ea40f60df3e9d3a0cbe64d8d28",
+    "track": "archive",
+    "provenance": "superseded; do not use for reproduced main result"
+  },
+  {
+    "path": "archive/superseded/flood_step82/step82_swin_oof_training.py",
+    "source": "/mnt/data/flood_step82/step82_swin_oof_training.py",
+    "sha256": "25042cc88be1e146ad0387739bb09dfaf34f4cf73a3dc7d46645312e4b4690e1",
+    "track": "archive",
+    "provenance": "superseded; do not use for reproduced main result"
+  },
+  {
+    "path": "reference_results/step64_report.json",
+    "source": "/mnt/data/step64_report.json",
+    "sha256": "542d0745e136c3ee0661c07f7f3812e68f28319830f3df9c82d356d71a2fdb04",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step65_report.json",
+    "source": "/mnt/data/step65_report.json",
+    "sha256": "4e3d821affe398855e55fd833774e034ec863bcf35c04d7da53954b48cd24591",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step66_report.json",
+    "source": "/mnt/data/step66_report.json",
+    "sha256": "8248407cfafe13202e46b1efc480d3e04b195a39615860fa93f1563d8261708f",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step73_report.json",
+    "source": "/mnt/data/step73_report.json",
+    "sha256": "c85f61066f6d63b35f56166313c637db13f5704ceaaec3eb147614a901191db8",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step74_report.json",
+    "source": "/mnt/data/step74_report.json",
+    "sha256": "8bf0e062474bf6c46e341f7c1f2c13ea2830b900d0aa184b4c5caed26dbd7009",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step75_report.json",
+    "source": "/mnt/data/step75_report.json",
+    "sha256": "b137b28ed19bb227a0485e167b2eb514be774e0d142f79fd3e5d500cf664c0c2",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step77_report.json",
+    "source": "/mnt/data/step77_report.json",
+    "sha256": "416cde0ebeae1cfe6e3fb6a4ffba64f092c61bf2e8d46aad87216db0d82ffdee",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step78_report.json",
+    "source": "/mnt/data/step78_report.json",
+    "sha256": "51fe46e7187081ec103fb54c5cbe83692f15e02f29ceb936359336e77a2ca46c",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step79_report.json",
+    "source": "/mnt/data/step79_report.json",
+    "sha256": "deaabcbc8d915864ea7755376e548d2f6ffae0da5da04b5d0e80ede58ea49a2e",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step81_report.json",
+    "source": "/mnt/data/step81_report.json",
+    "sha256": "efa9d3b882134ef2d6a062e80b7066e60b5699880a43c6df3b8d5fef80999c19",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step82_report.json",
+    "source": "/mnt/data/step82_report.json",
+    "sha256": "84d274ae23db10cdd60d1ec2904d79dd9d49ff520aab0b3b7405deda473a992e",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step83_report.json",
+    "source": "/mnt/data/step83_report.json",
+    "sha256": "7f23578da81347071c12b070447328f6e4eb397412e7a50605690f05f4a592db",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step84_report.json",
+    "source": "/mnt/data/step84_report.json",
+    "sha256": "307a06519ec445b62de6ef024e488019d80668c65612fd401760a62e3833d0a3",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step85_report.json",
+    "source": "/mnt/data/step85_report.json",
+    "sha256": "5d157af5e7295fec360c3402761f3fab0a4c39c437c27d242a9d0d4f3cba4dbe",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step86_report.json",
+    "source": "/mnt/data/step86_report.json",
+    "sha256": "e5ff4eb76b4a21b51b461338563313d5bbdac80a352e77991eaa9b1a00163646",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step87_report.json",
+    "source": "/mnt/data/step87_report.json",
+    "sha256": "b033638ad64616886f74a7aa13cd1e8502aba931159faf444c1245765d34d52d",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step88_report.json",
+    "source": "/mnt/data/step88_report.json",
+    "sha256": "2d2f590148a720f7f2e8b8825042dafce14e5d2cad63858aa09d26323f09d613",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step89_report.json",
+    "source": "/mnt/data/step89_report.json",
+    "sha256": "7b8449c6e13fa3cdc64d36e009239a46f4d43e9fe846d950a579b859d30cf160",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step90_report.json",
+    "source": "/mnt/data/step90_report.json",
+    "sha256": "c0f84df79cd3c71f7da396be04779cd3d9634fac987853d67f37c599c7972142",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step91_report.json",
+    "source": "/mnt/data/step91_report.json",
+    "sha256": "76e365562c652f41c7fb9e764e239c30336eae956db9965067547e5ea76479df",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step92_report.json",
+    "source": "/mnt/data/step92_report.json",
+    "sha256": "5844ef63a60850cecf9a4badccbc3c8b1630300774dfd83d9472e5392654c277",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  },
+  {
+    "path": "reference_results/step93_report.json",
+    "source": "/mnt/data/step93_report.json",
+    "sha256": "821452efe6bacb289de815ecc6ca2934adc48b36dbc1d09823fb61153b7b448c",
+    "track": "result",
+    "provenance": "user uploaded output; provenance snapshot"
+  }
+]

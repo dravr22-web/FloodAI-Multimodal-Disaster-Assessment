@@ -1,0 +1,293 @@
+{
+  "audit": {
+    "annotation_counts": {
+      "damage": {
+        "dev": 529,
+        "test": 529,
+        "train": 2468
+      },
+      "humanitarian": {
+        "dev": 2237,
+        "test": 2237,
+        "train": 13608
+      },
+      "informative": {
+        "dev": 2237,
+        "test": 2237,
+        "train": 13608
+      }
+    },
+    "annotation_rows_total": 39690,
+    "contradictory_labels_for_same_task_pair": 0,
+    "cross_event_group_examples": [],
+    "events": {
+      "california_wildfires": {
+        "damage": {
+          "little_or_no_damage": 15,
+          "mild_damage": 51,
+          "severe_damage": 465
+        },
+        "humanitarian": {
+          "affected_individuals": 60,
+          "infrastructure_and_utility_damage": 348,
+          "injured_or_dead_people": 57,
+          "missing_or_found_people": 5,
+          "not_humanitarian": 461,
+          "other_relevant_information": 410,
+          "rescue_volunteering_or_donation_effort": 215,
+          "vehicle_damage": 33
+        },
+        "informative": {
+          "informative": 1127,
+          "not_informative": 462
+        }
+      },
+      "hurricane_harvey": {
+        "damage": {
+          "little_or_no_damage": 116,
+          "mild_damage": 220,
+          "severe_damage": 556
+        },
+        "humanitarian": {
+          "affected_individuals": 188,
+          "infrastructure_and_utility_damage": 625,
+          "injured_or_dead_people": 38,
+          "not_humanitarian": 1563,
+          "other_relevant_information": 1056,
+          "rescue_volunteering_or_donation_effort": 902,
+          "vehicle_damage": 62
+        },
+        "informative": {
+          "informative": 2892,
+          "not_informative": 1542
+        }
+      },
+      "hurricane_irma": {
+        "damage": {
+          "little_or_no_damage": 250,
+          "mild_damage": 229,
+          "severe_damage": 316
+        },
+        "humanitarian": {
+          "affected_individuals": 97,
+          "infrastructure_and_utility_damage": 600,
+          "injured_or_dead_people": 37,
+          "missing_or_found_people": 5,
+          "not_humanitarian": 1645,
+          "other_relevant_information": 1486,
+          "rescue_volunteering_or_donation_effort": 596,
+          "vehicle_damage": 38
+        },
+        "informative": {
+          "informative": 2889,
+          "not_informative": 1615
+        }
+      },
+      "hurricane_maria": {
+        "damage": {
+          "little_or_no_damage": 80,
+          "mild_damage": 273,
+          "severe_damage": 509
+        },
+        "humanitarian": {
+          "affected_individuals": 117,
+          "infrastructure_and_utility_damage": 583,
+          "injured_or_dead_people": 31,
+          "missing_or_found_people": 7,
+          "not_humanitarian": 2028,
+          "other_relevant_information": 1036,
+          "rescue_volunteering_or_donation_effort": 736,
+          "vehicle_damage": 18
+        },
+        "informative": {
+          "informative": 2526,
+          "not_informative": 2030
+        }
+      },
+      "iraq_iran_earthquake": {
+        "damage": {
+          "little_or_no_damage": 4,
+          "mild_damage": 11,
+          "severe_damage": 158
+        },
+        "humanitarian": {
+          "affected_individuals": 39,
+          "infrastructure_and_utility_damage": 105,
+          "injured_or_dead_people": 82,
+          "not_humanitarian": 139,
+          "other_relevant_information": 155,
+          "rescue_volunteering_or_donation_effort": 71,
+          "vehicle_damage": 6
+        },
+        "informative": {
+          "informative": 436,
+          "not_informative": 161
+        }
+      },
+      "mexico_earthquake": {
+        "damage": {
+          "little_or_no_damage": 5,
+          "mild_damage": 25,
+          "severe_damage": 148
+        },
+        "humanitarian": {
+          "affected_individuals": 52,
+          "infrastructure_and_utility_damage": 148,
+          "injured_or_dead_people": 71,
+          "missing_or_found_people": 11,
+          "not_humanitarian": 440,
+          "other_relevant_information": 268,
+          "rescue_volunteering_or_donation_effort": 375,
+          "vehicle_damage": 15
+        },
+        "informative": {
+          "informative": 936,
+          "not_informative": 444
+        }
+      },
+      "srilanka_floods": {
+        "damage": {
+          "little_or_no_damage": 5,
+          "mild_damage": 30,
+          "severe_damage": 60
+        },
+        "humanitarian": {
+          "affected_individuals": 28,
+          "infrastructure_and_utility_damage": 66,
+          "injured_or_dead_people": 11,
+          "missing_or_found_people": 5,
+          "not_humanitarian": 722,
+          "other_relevant_information": 66,
+          "rescue_volunteering_or_donation_effort": 121,
+          "vehicle_damage": 3
+        },
+        "informative": {
+          "informative": 315,
+          "not_informative": 707
+        }
+      }
+    },
+    "groups_spanning_events": 0,
+    "groups_spanning_publisher_splits": 7671,
+    "limitations": [
+      "Exact ID/path grouping does not detect near-duplicate imagery or paraphrases.",
+      "File existence does not imply decodable or semantically consistent image contents.",
+      "The original publisher test rows are already visible. New event splits are prospectively designated, not truly blind.",
+      "CrisisMMD predominantly English; not a cross-lingual evaluation."
+    ],
+    "missing_image_rows": 0,
+    "missing_image_rows_by_event": {},
+    "unique_connected_identity_groups": 16058,
+    "unique_image_paths": 18082
+  },
+  "created_utc": "2026-11-22T00:55:35.251418+00:00",
+  "dataset_root": "E:\\Flood_AI\\datasets\\CrisisMMD_v2\\hf_snapshot",
+  "event_assignments": {
+    "california_wildfires": "train",
+    "hurricane_harvey": "train",
+    "hurricane_irma": "validation",
+    "hurricane_maria": "train",
+    "iraq_iran_earthquake": "train",
+    "mexico_earthquake": "train",
+    "srilanka_floods": "test"
+  },
+  "image_check": {
+    "checked": 18082,
+    "failure_count": 0,
+    "failures": [],
+    "mode": "all"
+  },
+  "label_counts": {
+    "damage/test": {
+      "little_or_no_damage": 5,
+      "mild_damage": 30,
+      "severe_damage": 60
+    },
+    "damage/train": {
+      "little_or_no_damage": 220,
+      "mild_damage": 580,
+      "severe_damage": 1836
+    },
+    "damage/validation": {
+      "little_or_no_damage": 250,
+      "mild_damage": 229,
+      "severe_damage": 316
+    },
+    "humanitarian/test": {
+      "affected_individuals": 28,
+      "infrastructure_and_utility_damage": 66,
+      "injured_or_dead_people": 11,
+      "missing_or_found_people": 5,
+      "not_humanitarian": 722,
+      "other_relevant_information": 66,
+      "rescue_volunteering_or_donation_effort": 121,
+      "vehicle_damage": 3
+    },
+    "humanitarian/train": {
+      "affected_individuals": 456,
+      "infrastructure_and_utility_damage": 1809,
+      "injured_or_dead_people": 279,
+      "missing_or_found_people": 23,
+      "not_humanitarian": 4631,
+      "other_relevant_information": 2925,
+      "rescue_volunteering_or_donation_effort": 2299,
+      "vehicle_damage": 134
+    },
+    "humanitarian/validation": {
+      "affected_individuals": 97,
+      "infrastructure_and_utility_damage": 600,
+      "injured_or_dead_people": 37,
+      "missing_or_found_people": 5,
+      "not_humanitarian": 1645,
+      "other_relevant_information": 1486,
+      "rescue_volunteering_or_donation_effort": 596,
+      "vehicle_damage": 38
+    },
+    "informative/test": {
+      "informative": 315,
+      "not_informative": 707
+    },
+    "informative/train": {
+      "informative": 7917,
+      "not_informative": 4639
+    },
+    "informative/validation": {
+      "informative": 2889,
+      "not_informative": 1615
+    }
+  },
+  "model_inference_performed": false,
+  "publisher_splits_used_for_assignment": false,
+  "source_annotation_sha256": {
+    "damage/dev": "210e41c7d9a24d61603a0294c15ddab730f194a0f56e51039cfa118f723b492c",
+    "damage/test": "acc32d6caa202528248f9cc61d7c945855495fbcb8eeb8b53bc04b5e6b884133",
+    "damage/train": "56d7fb70546b06211548ff20eedf45de9a1d6cc686750d8cb9c1c4e1a0a0b790",
+    "humanitarian/dev": "c79f828892c5b92ef4f296963b90c4a410459f0b433b6c3c897d8a0e82df2200",
+    "humanitarian/test": "c0acf8a1b13e253814a50f7e007e2b0f3da32f87bc44fe648cef820bd3d196b3",
+    "humanitarian/train": "8e4fed17c4b9a4feb8df22443e018615efc8caf11527096885ab970cb41df991",
+    "informative/dev": "a7ed9fc51c9c60eb47f621ac150170545e328c77949ded30f41cbceef416f2f7",
+    "informative/test": "d8925da5067754c1c4e29ef33a42816a3266b9573bcefc19469391c1fb719846",
+    "informative/train": "7fb901ade34edf6e673dc795773cb5255eca9f77a4b4d2a4af907c2163e98ba6"
+  },
+  "stage": 73,
+  "status": "PROSPECTIVE_EVENT_PARTITION_LOCK_CREATED",
+  "test_event": "srilanka_floods",
+  "test_is_blind": false,
+  "train_events": [
+    "california_wildfires",
+    "hurricane_harvey",
+    "hurricane_maria",
+    "iraq_iran_earthquake",
+    "mexico_earthquake"
+  ],
+  "training_performed": false,
+  "validation_event": "hurricane_irma",
+  "warnings": [
+    "Train/validation/test are event-separated by exact event_name; no near-duplicate or semantic similarity guarantee.",
+    "Publisher-split results are NOT directly comparable to this new event split.",
+    "The test event is prospectively assigned from visible annotations, not a never-accessed blind corpus.",
+    "Do not perform test-based feature selection, tuning or threshold selection.",
+    "Classes missing from an event cannot be evaluated there; inspect label_counts.",
+    "No cross-lingual performance is supported by these English-dominant records."
+  ]
+}

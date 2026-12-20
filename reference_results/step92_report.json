@@ -1,0 +1,80 @@
+{
+  "candidate_pairs": 521,
+  "created_utc": "2026-11-22T14:48:39.430807+00:00",
+  "decision_counts": {
+    "PENDING": 521
+  },
+  "final_test_authorized": false,
+  "limitations": [
+    "Human review is required for resolving candidate duplicate pairs; program cannot infer decisions.",
+    "Confirmed shared content does not by itself demonstrate exploitable leakage.",
+    "A Step91 frozen protocol must not be silently edited to accommodate later review outcomes.",
+    "Sri Lanka is historically nonblind. No label-independent audit can establish blind independent generalization.",
+    "Cross-event candidate flags can miss other forms of contamination."
+  ],
+  "model_inference_performed": false,
+  "original_test_records_retained": 1022,
+  "pending_pair_count": 521,
+  "readiness_gates": [
+    {
+      "detail": "Step91 protocol and source queue SHA-256 verified",
+      "gate": "locked_protocol_integrity",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 review-field validation issues",
+      "gate": "review_sheet_consistency",
+      "status": "PASS"
+    },
+    {
+      "detail": "521 unresolved or invalid pairs",
+      "gate": "all_521_decisions_resolved",
+      "status": "BLOCKED"
+    },
+    {
+      "detail": "46 unresolved or invalid test-related pairs",
+      "gate": "all_46_test_related_decisions_resolved",
+      "status": "BLOCKED"
+    },
+    {
+      "detail": "All 1022 original Sri Lanka test records retained",
+      "gate": "preserve_full_original_test",
+      "status": "PASS"
+    },
+    {
+      "detail": "Publisher labels historically visible and test image/text content inspected in Step88/90",
+      "gate": "nonblind_test_history",
+      "status": "CAUTION"
+    },
+    {
+      "detail": "A separate written authorization and executable final evaluation are not part of Step92",
+      "gate": "independent_test_authorization",
+      "status": "BLOCKED"
+    }
+  ],
+  "review_validation_issues": {},
+  "reviewed_pair_count": 0,
+  "source_decision_snapshot_changed_since_step91": false,
+  "source_sha256": {
+    "results/step89_crisismmd_duplicate_adjudication/step89_pair_adjudication_queue.csv": "2755e54234605faa2199d3403ed18be052cae67d8a823e44652e217ec43df63b",
+    "results/step90_crisismmd_human_duplicate_review/step90_report.json": "c0f84df79cd3c71f7da396be04779cd3d9634fac987853d67f37c599c7972142",
+    "results/step90_crisismmd_human_duplicate_review/step90_review_finalization/step90_review_summary.json": "5c0d03325fa8113cde88b0a154e7a104353c335d1e66da84d923505a78183cf2",
+    "results/step90_crisismmd_human_duplicate_review/step90_review_finalization/step90_review_summary_integrity.json": "5a44faca5122e3643b134c82c51d13bc5afd415413d98bd3f81f1b215da7e9eb",
+    "results/step90_crisismmd_human_duplicate_review/step90_review_finalization/step90_reviewed_decisions.csv": "e888285f9b65c325320ade63913f6dfc34d7e042a37b9ddb61c788208ac14989",
+    "results/step91_crisismmd_contamination_protocol_lock/step91_integrity.json": "d6e2b6edcd78732956c5e054f5d6f1e3e9c04fb8d103d08138c6876362e56714",
+    "results/step91_crisismmd_contamination_protocol_lock/step91_pair_handling.csv": "5086cf052235d009f77249a19c1267d39d175e5ca7faae038dfc560b53d0629e",
+    "results/step91_crisismmd_contamination_protocol_lock/step91_prespecified_analysis_plan.json": "eeb6cf06f323e1c1af27e508b0e6e99e406815cf209e06527cad0d8499cd2c4e",
+    "results/step91_crisismmd_contamination_protocol_lock/step91_report.json": "76e365562c652f41c7fb9e764e239c30336eae956db9965067547e5ea76479df"
+  },
+  "stage": 92,
+  "status": "REVIEW_DECISIONS_VALIDATED_TEST_HELD",
+  "test_content_accessed": false,
+  "test_labels_accessed": false,
+  "test_ready_for_confirmatory_claim": false,
+  "test_records_excluded": 0,
+  "test_related_confirmed_shared_content_pairs": 0,
+  "test_related_pairs": 46,
+  "test_related_unresolved_or_invalid_pairs": 46,
+  "training_performed": false,
+  "uncertain_pair_count": 0
+}

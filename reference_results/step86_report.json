@@ -1,0 +1,254 @@
+{
+  "calibration_fitted": false,
+  "created_utc": "2026-11-22T14:02:22.731879+00:00",
+  "gates": [
+    {
+      "detail": "Step73 and Step81\u201385 source and result hashes verified",
+      "gate": "development_source_sha256",
+      "status": "PASS"
+    },
+    {
+      "detail": "Step84/85 source chain verifies 12,556 development-only OOF records",
+      "gate": "recordwise_modality_alignment",
+      "status": "PASS"
+    },
+    {
+      "detail": "No new coefficient or calibration selection; 75:25 late fusion preserved",
+      "gate": "primary_rule_frozen",
+      "status": "PASS"
+    },
+    {
+      "detail": "Hurricane Irma already used to select alpha; do not treat it as confirmatory",
+      "gate": "existing_holdout_reuse",
+      "status": "CAUTION"
+    },
+    {
+      "detail": "Sri Lanka is prospectively reserved, but not strictly blind",
+      "gate": "test_independence",
+      "status": "CAUTION"
+    },
+    {
+      "detail": "OOF temperatures not demonstrated to transfer to all-training checkpoints",
+      "gate": "calibrator_transfer",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "Missing/found and vehicle damage remain unpredicted in pooled OOF fusion",
+      "gate": "rare_class_reliability",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "No cross-lingual evaluation in these steps",
+      "gate": "cross_lingual_claim",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "Only late probability fusion evaluated",
+      "gate": "attention_fusion_claim",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "This protocol audit does not trigger or authorize test access",
+      "gate": "test_execution_permission",
+      "status": "BLOCKED"
+    }
+  ],
+  "inference_performed": false,
+  "metrics": [
+    {
+      "accuracy": 0.520786874800892,
+      "brier_temperature": 0.619771368905498,
+      "brier_uncalibrated": 0.6489779652474732,
+      "ece_temperature": 0.034361950486471234,
+      "ece_uncalibrated": 0.15501253070435647,
+      "eventwise_nll_improvements": 5,
+      "macro_f1": 0.35232805999066213,
+      "model": "text",
+      "nll_temperature": 1.283768062969664,
+      "nll_uncalibrated": 1.3389183711688717,
+      "temperature_mean": 1.3829207370206142,
+      "weighted_f1": 0.5161289413592679
+    },
+    {
+      "accuracy": 0.5225390251672507,
+      "brier_temperature": 0.6247396016189483,
+      "brier_uncalibrated": 0.6441556177597982,
+      "ece_temperature": 0.013762386661216536,
+      "ece_uncalibrated": 0.11894218779097641,
+      "eventwise_nll_improvements": 5,
+      "macro_f1": 0.28109874779541505,
+      "model": "image",
+      "nll_temperature": 1.2936376071966662,
+      "nll_uncalibrated": 1.354981722244313,
+      "temperature_mean": 1.4394504048339027,
+      "weighted_f1": 0.49490975657933595
+    },
+    {
+      "accuracy": 0.5442019751513221,
+      "brier_temperature": 0.5747277141242202,
+      "brier_uncalibrated": 0.5758406229359725,
+      "ece_temperature": 0.05066486333259047,
+      "ece_uncalibrated": 0.062100494102107155,
+      "eventwise_nll_improvements": 4,
+      "macro_f1": 0.36093283990929614,
+      "model": "fusion",
+      "nll_temperature": 1.1379634143687118,
+      "nll_uncalibrated": 1.1352861630986555,
+      "temperature_mean": 1.049235138170972,
+      "weighted_f1": 0.5377429770223896
+    }
+  ],
+  "n_development_oof": 12556,
+  "primary_decision": {
+    "calibrated_fusion_role": "exploratory_sensitivity_analysis_only",
+    "frozen_development_record_count": 12556,
+    "image_weight": 0.25,
+    "independent_final_test_authorized_by_this_step": false,
+    "independent_final_test_performed": false,
+    "locked_test_event": "srilanka_floods",
+    "no_new_model_or_calibration_fitting": true,
+    "no_new_threshold_or_weight_selection": true,
+    "primary_decision_rationale": [
+      "On five development OOF event folds, fusion uncalibrated macro-F1 exceeded the text-only comparator.",
+      "Fusion temperature scaling improves pooled ECE and marginally Brier but worsens pooled NLL.",
+      "Scalar temperature scaling preserves predicted labels and does not improve accuracy or F1.",
+      "OOF calibration transfer to full-train checkpoints is unverified; do not deploy the learned OOF temperatures to the full-trained model without separate evaluation."
+    ],
+    "primary_model": "frozen_probability_late_fusion",
+    "primary_output": "uncalibrated_probabilities",
+    "primary_probability_rule": "p = 0.75 * p_text + 0.25 * p_image",
+    "scientific_limitations": [
+      "Single-seed text and image baselines and five development events only.",
+      "Alpha previously selected using Hurricane Irma validation; repeat validation reporting is not independent.",
+      "OOF calibrator training base models overlap in training-event histories: not fully nested evaluation.",
+      "The original full-training checkpoints differ from the fold-specific OOF models.",
+      "Two extremely rare classes are unpredicted by pooled OOF fusion; no reliable rare-class performance claim.",
+      "No genuine multilingual evaluation, end-to-end attention fusion, or downstream prioritization model yet.",
+      "Exact ID disjointness alone does not rule out semantic/perceptual near-duplicates.",
+      "Original image/text checkpoint replay disagreements (2 image, 6 text) remain causally unresolved."
+    ],
+    "selection_provenance": "alpha=0.75 was selected on Hurricane Irma in Step77; its validation outcome is post-selection.",
+    "source_sha256": {
+      "step84_and_earlier": {
+        "step84_files_sha256": {
+          "STEP84_REVIEW.md": "396da19c68ce9d2e25c4b447a9dd85ec895345e47aaf4990e8e3d30a46ccdb68",
+          "step84_calibrated_development_oof_probabilities.csv": "5b77c644852d49fa6e7ae5fe22d0480204a4a725ca5e7c74ece2bf3e4b388b7b",
+          "step84_fold_calibration_metrics.csv": "e5601550176d9f69b78f5dc183f234b8e5593ea82c7af66a206e9b70dcc61786",
+          "step84_report.json": "307a06519ec445b62de6ef024e488019d80668c65612fd401760a62e3833d0a3"
+        },
+        "step84_integrity_sha256": "7550ec3c8c3a545cd7401a9d77565bfa99e8da6b187c9c555f4b67d5d4996216",
+        "step84_report_sha256": "307a06519ec445b62de6ef024e488019d80668c65612fd401760a62e3833d0a3",
+        "upstream": {
+          "event_counts": {
+            "california_wildfires": 1589,
+            "hurricane_harvey": 4434,
+            "hurricane_maria": 4556,
+            "iraq_iran_earthquake": 597,
+            "mexico_earthquake": 1380
+          },
+          "step83_integrity_sha256": "575cb6cd695686b0f49d2ddefa2e820d8e21dc11e9d685f76407240f23190e7b",
+          "step83_report_sha256": "7f23578da81347071c12b070447328f6e4eb397412e7a50605690f05f4a592db",
+          "step83_upstream": {
+            "oof_n": 12556,
+            "step81": {
+              "integrity_sha256": "3b64e99557cbd809c0e142b60822125dfbf82ce0316dc4466c11815633e6ea41",
+              "probabilities_sha256": "1a2867a34d63ed7b4cad2a586058851528f5a106b5cfa04f441b566c304f69da",
+              "report_sha256": "efa9d3b882134ef2d6a062e80b7066e60b5699880a43c6df3b8d5fef80999c19"
+            },
+            "step82": {
+              "integrity_sha256": "a91c8173fc489784906672fc6589ac967c15511fb5a2d110a1a8d5d78b236508",
+              "probabilities_sha256": "73c9a1edda938301bc873514205842696271c15bd6667863ac3b7aeacc95c28c",
+              "report_sha256": "84d274ae23db10cdd60d1ec2904d79dd9d49ff520aab0b3b7405deda473a992e"
+            },
+            "text_weight": 0.75,
+            "train_manifest_sha256": "833460b1b7d2368f93987f8cc46b275036105a5c78a0b41e7b8488401819e5c2",
+            "training_event_counts": {
+              "california_wildfires": 1589,
+              "hurricane_harvey": 4434,
+              "hurricane_maria": 4556,
+              "iraq_iran_earthquake": 597,
+              "mexico_earthquake": 1380
+            }
+          }
+        }
+      },
+      "step85_files_sha256": {
+        "STEP85_REVIEW.md": "6148f0cc5771255cf0812cb7337a3a0c2545130e73762d032744caa331028e2b",
+        "step85_confidence_bins.csv": "ec1abe4075c201f700c62a33071c10909d2f6c7813c661da64e316066cf414b1",
+        "step85_event_calibration_deltas.csv": "554ac03a11d9c3ad0d3cb580418001b183d7d4798d80ad04a0f1c234d8221f50",
+        "step85_report.json": "5d157af5e7295fec360c3402761f3fab0a4c39c437c27d242a9d0d4f3cba4dbe",
+        "step85_risk_coverage.csv": "080dd9588b109e9d6f80b44055f233445ee4505353f5792ddd1cc6f37e6e3730",
+        "step85_temperature_stability.csv": "814152c6ca1004194156cef653f776696a08e829ddcfc4e8be64c8bb509a8ebe"
+      },
+      "step85_integrity_sha256": "1e00522913fb0708ec67014969fb2f6d125d5776288816288b370319480893a9",
+      "step85_report_sha256": "5d157af5e7295fec360c3402761f3fab0a4c39c437c27d242a9d0d4f3cba4dbe"
+    },
+    "stage": 86,
+    "status": "PRIMARY_FUSION_BASELINE_FROZEN_DEVELOPMENT_ONLY",
+    "temperature_fit_used_in_primary": false,
+    "test_event_caveat": "Prospectively reserved but NOT strictly blind; publisher annotations were previously visible.",
+    "text_weight": 0.75
+  },
+  "recommended_next_protocol": "Before any one-time external test, freeze inference preprocessing, per-class metrics, failure-handling, source hashes, and a written analysis plan. A genuinely new independent disaster event with unseen annotations is preferable for confirmatory generalization claims. This Step86 tool does not read or permit access to the reserved Sri Lanka partition.",
+  "source_sha256": {
+    "step84_and_earlier": {
+      "step84_files_sha256": {
+        "STEP84_REVIEW.md": "396da19c68ce9d2e25c4b447a9dd85ec895345e47aaf4990e8e3d30a46ccdb68",
+        "step84_calibrated_development_oof_probabilities.csv": "5b77c644852d49fa6e7ae5fe22d0480204a4a725ca5e7c74ece2bf3e4b388b7b",
+        "step84_fold_calibration_metrics.csv": "e5601550176d9f69b78f5dc183f234b8e5593ea82c7af66a206e9b70dcc61786",
+        "step84_report.json": "307a06519ec445b62de6ef024e488019d80668c65612fd401760a62e3833d0a3"
+      },
+      "step84_integrity_sha256": "7550ec3c8c3a545cd7401a9d77565bfa99e8da6b187c9c555f4b67d5d4996216",
+      "step84_report_sha256": "307a06519ec445b62de6ef024e488019d80668c65612fd401760a62e3833d0a3",
+      "upstream": {
+        "event_counts": {
+          "california_wildfires": 1589,
+          "hurricane_harvey": 4434,
+          "hurricane_maria": 4556,
+          "iraq_iran_earthquake": 597,
+          "mexico_earthquake": 1380
+        },
+        "step83_integrity_sha256": "575cb6cd695686b0f49d2ddefa2e820d8e21dc11e9d685f76407240f23190e7b",
+        "step83_report_sha256": "7f23578da81347071c12b070447328f6e4eb397412e7a50605690f05f4a592db",
+        "step83_upstream": {
+          "oof_n": 12556,
+          "step81": {
+            "integrity_sha256": "3b64e99557cbd809c0e142b60822125dfbf82ce0316dc4466c11815633e6ea41",
+            "probabilities_sha256": "1a2867a34d63ed7b4cad2a586058851528f5a106b5cfa04f441b566c304f69da",
+            "report_sha256": "efa9d3b882134ef2d6a062e80b7066e60b5699880a43c6df3b8d5fef80999c19"
+          },
+          "step82": {
+            "integrity_sha256": "a91c8173fc489784906672fc6589ac967c15511fb5a2d110a1a8d5d78b236508",
+            "probabilities_sha256": "73c9a1edda938301bc873514205842696271c15bd6667863ac3b7aeacc95c28c",
+            "report_sha256": "84d274ae23db10cdd60d1ec2904d79dd9d49ff520aab0b3b7405deda473a992e"
+          },
+          "text_weight": 0.75,
+          "train_manifest_sha256": "833460b1b7d2368f93987f8cc46b275036105a5c78a0b41e7b8488401819e5c2",
+          "training_event_counts": {
+            "california_wildfires": 1589,
+            "hurricane_harvey": 4434,
+            "hurricane_maria": 4556,
+            "iraq_iran_earthquake": 597,
+            "mexico_earthquake": 1380
+          }
+        }
+      }
+    },
+    "step85_files_sha256": {
+      "STEP85_REVIEW.md": "6148f0cc5771255cf0812cb7337a3a0c2545130e73762d032744caa331028e2b",
+      "step85_confidence_bins.csv": "ec1abe4075c201f700c62a33071c10909d2f6c7813c661da64e316066cf414b1",
+      "step85_event_calibration_deltas.csv": "554ac03a11d9c3ad0d3cb580418001b183d7d4798d80ad04a0f1c234d8221f50",
+      "step85_report.json": "5d157af5e7295fec360c3402761f3fab0a4c39c437c27d242a9d0d4f3cba4dbe",
+      "step85_risk_coverage.csv": "080dd9588b109e9d6f80b44055f233445ee4505353f5792ddd1cc6f37e6e3730",
+      "step85_temperature_stability.csv": "814152c6ca1004194156cef653f776696a08e829ddcfc4e8be64c8bb509a8ebe"
+    },
+    "step85_integrity_sha256": "1e00522913fb0708ec67014969fb2f6d125d5776288816288b370319480893a9",
+    "step85_report_sha256": "5d157af5e7295fec360c3402761f3fab0a4c39c437c27d242a9d0d4f3cba4dbe"
+  },
+  "stage": 86,
+  "status": "DEVELOPMENT_BASELINE_FROZEN_TEST_NOT_RUN",
+  "test_ready_for_confirmatory_claims": false,
+  "test_records_read": false,
+  "training_performed": false,
+  "validation_records_read": false
+}

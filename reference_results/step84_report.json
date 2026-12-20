@@ -1,0 +1,681 @@
+{
+  "alpha": 0.75,
+  "alpha_selected_here": false,
+  "calibration_method": "single scalar temperature on log clipped probabilities: softmax(log(max(p,1e-12))/T)",
+  "created_utc": "2026-11-22T13:48:34.461922+00:00",
+  "equal_event_means": {
+    "fusion": {
+      "after": {
+        "accuracy": 0.5170517365598885,
+        "brier_multiclass": 0.6055717860530431,
+        "ece_10_bins": 0.07658533565233927,
+        "macro_f1": 0.35104144705845386,
+        "nll": 1.2062790443355098
+      },
+      "before": {
+        "accuracy": 0.5170517365598885,
+        "brier_multiclass": 0.6071835065851793,
+        "ece_10_bins": 0.08422580080931719,
+        "macro_f1": 0.35104144705845386,
+        "nll": 1.2062863950539229
+      }
+    },
+    "image": {
+      "after": {
+        "accuracy": 0.4911830000266229,
+        "brier_multiclass": 0.6566012722159572,
+        "ece_10_bins": 0.057517973027632806,
+        "macro_f1": 0.2721164621119506,
+        "nll": 1.3713793713853708
+      },
+      "before": {
+        "accuracy": 0.4911830000266229,
+        "brier_multiclass": 0.6833230371929344,
+        "ece_10_bins": 0.1410647970705064,
+        "macro_f1": 0.2721164621119506,
+        "nll": 1.4579707217905997
+      }
+    },
+    "text": {
+      "after": {
+        "accuracy": 0.49648002305994093,
+        "brier_multiclass": 0.6511291873473202,
+        "ece_10_bins": 0.0767178160757068,
+        "macro_f1": 0.3419185253200245,
+        "nll": 1.3606372924284025
+      },
+      "before": {
+        "accuracy": 0.49648002305994093,
+        "brier_multiclass": 0.6848633683158646,
+        "ece_10_bins": 0.17183482727618288,
+        "macro_f1": 0.3419185253200245,
+        "nll": 1.4380696597904328
+      }
+    }
+  },
+  "event_count": 5,
+  "fit_iterations": 56,
+  "fit_objective": "negative log-likelihood",
+  "fold_results": [
+    {
+      "after": {
+        "accuracy": 0.43612334801762115,
+        "brier_multiclass": 0.7128237672867557,
+        "ece_10_bins": 0.12346472882848508,
+        "macro_f1": 0.32396380694463284,
+        "mean_top_confidence": 0.5567769535095568,
+        "n": 1589,
+        "nll": 1.4764297323158613,
+        "weighted_f1": 0.43273791032754944
+      },
+      "before": {
+        "accuracy": 0.43612334801762115,
+        "brier_multiclass": 0.7627569921030217,
+        "ece_10_bins": 0.2252559205549402,
+        "macro_f1": 0.32396380694463284,
+        "mean_top_confidence": 0.6613792685725615,
+        "n": 1589,
+        "nll": 1.5925625092238707,
+        "weighted_f1": 0.43273791032754944
+      },
+      "delta_brier": -0.04993322481626605,
+      "delta_ece": -0.10179119172645512,
+      "delta_nll": -0.11613277690800938,
+      "evaluation_records": 1589,
+      "fit_records": 10967,
+      "fitting_events": "hurricane_harvey,hurricane_maria,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "california_wildfires",
+      "model": "text",
+      "temperature": 1.3457384000165369,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5466847090663058,
+        "brier_multiclass": 0.5973063676558403,
+        "ece_10_bins": 0.03851444741874415,
+        "macro_f1": 0.35436007890571863,
+        "mean_top_confidence": 0.5829515203303743,
+        "n": 4434,
+        "nll": 1.22903163886192,
+        "weighted_f1": 0.5354098045941904
+      },
+      "before": {
+        "accuracy": 0.5466847090663058,
+        "brier_multiclass": 0.6275534395590959,
+        "ece_10_bins": 0.15152615712313935,
+        "macro_f1": 0.35436007890571863,
+        "mean_top_confidence": 0.698120168910645,
+        "n": 4434,
+        "nll": 1.289039063153785,
+        "weighted_f1": 0.5354098045941904
+      },
+      "delta_brier": -0.030247071903255596,
+      "delta_ece": -0.1130117097043952,
+      "delta_nll": -0.0600074242918649,
+      "evaluation_records": 4434,
+      "fit_records": 8122,
+      "fitting_events": "california_wildfires,hurricane_maria,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "hurricane_harvey",
+      "model": "text",
+      "temperature": 1.3805129622315708,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5452151009657594,
+        "brier_multiclass": 0.581402016668731,
+        "ece_10_bins": 0.04605054489457488,
+        "macro_f1": 0.3501384124107361,
+        "mean_top_confidence": 0.5257937492517022,
+        "n": 4556,
+        "nll": 1.1963629217667093,
+        "weighted_f1": 0.5437104024888061
+      },
+      "before": {
+        "accuracy": 0.5452151009657594,
+        "brier_multiclass": 0.5978561770247649,
+        "ece_10_bins": 0.1174327849139596,
+        "macro_f1": 0.3501384124107361,
+        "mean_top_confidence": 0.6626478858797191,
+        "n": 4556,
+        "nll": 1.2009848821517042,
+        "weighted_f1": 0.5437104024888061
+      },
+      "delta_brier": -0.016454160356033865,
+      "delta_ece": -0.07138224001938473,
+      "delta_nll": -0.00462196038499485,
+      "evaluation_records": 4556,
+      "fit_records": 8000,
+      "fitting_events": "california_wildfires,hurricane_harvey,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "hurricane_maria",
+      "model": "text",
+      "temperature": 1.4684902464913712,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.48408710217755446,
+        "brier_multiclass": 0.6776867226600687,
+        "ece_10_bins": 0.07200268809134122,
+        "macro_f1": 0.3583273782197988,
+        "mean_top_confidence": 0.5251231193721541,
+        "n": 597,
+        "nll": 1.444560150419239,
+        "weighted_f1": 0.46896247781841677
+      },
+      "before": {
+        "accuracy": 0.48408710217755446,
+        "brier_multiclass": 0.7046558668274027,
+        "ece_10_bins": 0.15546196307068674,
+        "macro_f1": 0.3583273782197988,
+        "mean_top_confidence": 0.6395490652482412,
+        "n": 597,
+        "nll": 1.526335163692071,
+        "weighted_f1": 0.46896247781841677
+      },
+      "delta_brier": -0.02696914416733398,
+      "delta_ece": -0.08345927497934552,
+      "delta_nll": -0.0817750132728321,
+      "evaluation_records": 597,
+      "fit_records": 11959,
+      "fitting_events": "california_wildfires,hurricane_harvey,hurricane_maria,mexico_earthquake",
+      "held_out_event": "iraq_iran_earthquake",
+      "model": "text",
+      "temperature": 1.372816202242873,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.4702898550724638,
+        "brier_multiclass": 0.6864270624652047,
+        "ece_10_bins": 0.10355667114538869,
+        "macro_f1": 0.322802950119236,
+        "mean_top_confidence": 0.5738465262178525,
+        "n": 1380,
+        "nll": 1.4568020187782824,
+        "weighted_f1": 0.4714147406571434
+      },
+      "before": {
+        "accuracy": 0.4702898550724638,
+        "brier_multiclass": 0.7314943660650378,
+        "ece_10_bins": 0.20949731071818845,
+        "macro_f1": 0.322802950119236,
+        "mean_top_confidence": 0.6797871657906522,
+        "n": 1380,
+        "nll": 1.5814266807307333,
+        "weighted_f1": 0.4714147406571434
+      },
+      "delta_brier": -0.04506730359983313,
+      "delta_ece": -0.10594063957279976,
+      "delta_nll": -0.12462466195245092,
+      "evaluation_records": 1380,
+      "fit_records": 11176,
+      "fitting_events": "california_wildfires,hurricane_harvey,hurricane_maria,iraq_iran_earthquake",
+      "held_out_event": "mexico_earthquake",
+      "model": "text",
+      "temperature": 1.3470458741207194,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.41787287602265577,
+        "brier_multiclass": 0.7221671906496306,
+        "ece_10_bins": 0.10769576157339633,
+        "macro_f1": 0.22486376983558778,
+        "mean_top_confidence": 0.5255686375960521,
+        "n": 1589,
+        "nll": 1.514184167303922,
+        "weighted_f1": 0.3719024898980135
+      },
+      "before": {
+        "accuracy": 0.41787287602265577,
+        "brier_multiclass": 0.7672323635755441,
+        "ece_10_bins": 0.21208893492259284,
+        "macro_f1": 0.22486376983558778,
+        "mean_top_confidence": 0.6278687892865953,
+        "n": 1589,
+        "nll": 1.6553754508332077,
+        "weighted_f1": 0.3719024898980135
+      },
+      "delta_brier": -0.0450651729259135,
+      "delta_ece": -0.10439317334919651,
+      "delta_nll": -0.14119128352928567,
+      "evaluation_records": 1589,
+      "fit_records": 10967,
+      "fitting_events": "hurricane_harvey,hurricane_maria,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "california_wildfires",
+      "model": "image",
+      "temperature": 1.387197281801024,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5230040595399188,
+        "brier_multiclass": 0.6200012237016651,
+        "ece_10_bins": 0.02035187652332868,
+        "macro_f1": 0.26192269880700075,
+        "mean_top_confidence": 0.5196084173277147,
+        "n": 4434,
+        "nll": 1.2797550805958917,
+        "weighted_f1": 0.4889788796323925
+      },
+      "before": {
+        "accuracy": 0.5230040595399188,
+        "brier_multiclass": 0.6393168787922324,
+        "ece_10_bins": 0.1163272852154488,
+        "macro_f1": 0.26192269880700075,
+        "mean_top_confidence": 0.6393313447553676,
+        "n": 4434,
+        "nll": 1.3337411897221172,
+        "weighted_f1": 0.4889788796323925
+      },
+      "delta_brier": -0.01931565509056732,
+      "delta_ece": -0.09597540869212012,
+      "delta_nll": -0.05398610912622548,
+      "evaluation_records": 4434,
+      "fit_records": 8122,
+      "fitting_events": "california_wildfires,hurricane_maria,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "hurricane_harvey",
+      "model": "image",
+      "temperature": 1.4562002980090396,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5744073748902546,
+        "brier_multiclass": 0.5766136664861917,
+        "ece_10_bins": 0.05211110523761503,
+        "macro_f1": 0.3028075009010804,
+        "mean_top_confidence": 0.5259804894987212,
+        "n": 4556,
+        "nll": 1.1834028561370153,
+        "weighted_f1": 0.5665884083884045
+      },
+      "before": {
+        "accuracy": 0.5744073748902546,
+        "brier_multiclass": 0.583416754903739,
+        "ece_10_bins": 0.08150951259780506,
+        "macro_f1": 0.3028075009010804,
+        "mean_top_confidence": 0.6554978065044775,
+        "n": 4556,
+        "nll": 1.2098665348434028,
+        "weighted_f1": 0.5665884083884045
+      },
+      "delta_brier": -0.006803088417547287,
+      "delta_ece": -0.029398407360190032,
+      "delta_nll": -0.02646367870638744,
+      "evaluation_records": 4556,
+      "fit_records": 8000,
+      "fitting_events": "california_wildfires,hurricane_harvey,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "hurricane_maria",
+      "model": "image",
+      "temperature": 1.5074011391443003,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.4304857621440536,
+        "brier_multiclass": 0.717828895470489,
+        "ece_10_bins": 0.06918323937464355,
+        "macro_f1": 0.28069244316795344,
+        "mean_top_confidence": 0.49737897380654567,
+        "n": 597,
+        "nll": 1.5363063151918914,
+        "weighted_f1": 0.37675374515267424
+      },
+      "before": {
+        "accuracy": 0.4304857621440536,
+        "brier_multiclass": 0.7569194705392869,
+        "ece_10_bins": 0.1723586315877722,
+        "macro_f1": 0.28069244316795344,
+        "mean_top_confidence": 0.6028443937318259,
+        "n": 597,
+        "nll": 1.6712677562626805,
+        "weighted_f1": 0.37675374515267424
+      },
+      "delta_brier": -0.03909057506879787,
+      "delta_ece": -0.10317539221312866,
+      "delta_nll": -0.1349614410707891,
+      "evaluation_records": 597,
+      "fit_records": 11959,
+      "fitting_events": "california_wildfires,hurricane_harvey,hurricane_maria,mexico_earthquake",
+      "held_out_event": "iraq_iran_earthquake",
+      "model": "image",
+      "temperature": 1.4191974799321898,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5101449275362319,
+        "brier_multiclass": 0.6463953847718089,
+        "ece_10_bins": 0.03824788242918046,
+        "macro_f1": 0.2902958978481308,
+        "mean_top_confidence": 0.5194492876868796,
+        "n": 1380,
+        "nll": 1.343248437698133,
+        "weighted_f1": 0.4620979158404309
+      },
+      "before": {
+        "accuracy": 0.5101449275362319,
+        "brier_multiclass": 0.6697297181538694,
+        "ece_10_bins": 0.12303962102891307,
+        "macro_f1": 0.2902958978481308,
+        "mean_top_confidence": 0.632850679366884,
+        "n": 1380,
+        "nll": 1.419602677291591,
+        "weighted_f1": 0.4620979158404309
+      },
+      "delta_brier": -0.02333433338206048,
+      "delta_ece": -0.0847917385997326,
+      "delta_nll": -0.076354239593458,
+      "evaluation_records": 1380,
+      "fit_records": 11176,
+      "fitting_events": "california_wildfires,hurricane_harvey,hurricane_maria,iraq_iran_earthquake",
+      "held_out_event": "mexico_earthquake",
+      "model": "image",
+      "temperature": 1.4272558252829597,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.45185651353052236,
+        "brier_multiclass": 0.6745633141180591,
+        "ece_10_bins": 0.11401386937125302,
+        "macro_f1": 0.32667061536944175,
+        "mean_top_confidence": 0.5658703829017754,
+        "n": 1589,
+        "nll": 1.338167481527325,
+        "weighted_f1": 0.44796095949468673
+      },
+      "before": {
+        "accuracy": 0.45185651353052236,
+        "brier_multiclass": 0.6768601676125067,
+        "ece_10_bins": 0.12122473866482299,
+        "macro_f1": 0.32667061536944175,
+        "mean_top_confidence": 0.5730812521953453,
+        "n": 1589,
+        "nll": 1.3422246114233245,
+        "weighted_f1": 0.44796095949468673
+      },
+      "delta_brier": -0.002296853494447526,
+      "delta_ece": -0.007210869293569969,
+      "delta_nll": -0.0040571298959994895,
+      "evaluation_records": 1589,
+      "fit_records": 10967,
+      "fitting_events": "hurricane_harvey,hurricane_maria,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "california_wildfires",
+      "model": "fusion",
+      "temperature": 1.0233145959855146,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5635994587280109,
+        "brier_multiclass": 0.5617573148783164,
+        "ece_10_bins": 0.06443926728631048,
+        "macro_f1": 0.3573850709987682,
+        "mean_top_confidence": 0.6182464144722591,
+        "n": 4434,
+        "nll": 1.113796764360436,
+        "weighted_f1": 0.5483783511606022
+      },
+      "before": {
+        "accuracy": 0.5635994587280109,
+        "brier_multiclass": 0.5633155925798449,
+        "ece_10_bins": 0.06725969397132009,
+        "macro_f1": 0.3573850709987682,
+        "mean_top_confidence": 0.6275857747978092,
+        "n": 4434,
+        "nll": 1.1154669422436745,
+        "weighted_f1": 0.5483783511606022
+      },
+      "delta_brier": -0.0015582777015284988,
+      "delta_ece": -0.0028204266850096055,
+      "delta_nll": -0.0016701778832384218,
+      "evaluation_records": 4434,
+      "fit_records": 8122,
+      "fitting_events": "california_wildfires,hurricane_maria,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "hurricane_harvey",
+      "model": "fusion",
+      "temperature": 1.0288393141253014,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5803336259877085,
+        "brier_multiclass": 0.5289200172285208,
+        "ece_10_bins": 0.037405627304673165,
+        "macro_f1": 0.3728061982640544,
+        "mean_top_confidence": 0.5675628023711037,
+        "n": 4556,
+        "nll": 1.0394716955191035,
+        "weighted_f1": 0.579215925024976
+      },
+      "before": {
+        "accuracy": 0.5803336259877085,
+        "brier_multiclass": 0.5285770360607251,
+        "ece_10_bins": 0.043381413191567776,
+        "macro_f1": 0.3728061982640544,
+        "mean_top_confidence": 0.6024831186622409,
+        "n": 4556,
+        "nll": 1.0276333714659962,
+        "weighted_f1": 0.579215925024976
+      },
+      "delta_brier": 0.0003429811677956307,
+      "delta_ece": -0.005975785886894611,
+      "delta_nll": 0.011838324053107252,
+      "evaluation_records": 4556,
+      "fit_records": 8000,
+      "fitting_events": "california_wildfires,hurricane_harvey,iraq_iran_earthquake,mexico_earthquake",
+      "held_out_event": "hurricane_maria",
+      "model": "fusion",
+      "temperature": 1.1135527734801935,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.5025125628140703,
+        "brier_multiclass": 0.6367876018251897,
+        "ece_10_bins": 0.0733765912545353,
+        "macro_f1": 0.36938534931826017,
+        "mean_top_confidence": 0.5427506227386232,
+        "n": 597,
+        "nll": 1.299656707619577,
+        "weighted_f1": 0.487709705000906
+      },
+      "before": {
+        "accuracy": 0.5025125628140703,
+        "brier_multiclass": 0.6384439273976865,
+        "ece_10_bins": 0.08250995129721009,
+        "macro_f1": 0.36938534931826017,
+        "mean_top_confidence": 0.556866494106245,
+        "n": 597,
+        "nll": 1.3022319734112493,
+        "weighted_f1": 0.487709705000906
+      },
+      "delta_brier": -0.0016563255724968418,
+      "delta_ece": -0.009133360042674787,
+      "delta_nll": -0.002575265791672221,
+      "evaluation_records": 597,
+      "fit_records": 11959,
+      "fitting_events": "california_wildfires,hurricane_harvey,hurricane_maria,mexico_earthquake",
+      "held_out_event": "iraq_iran_earthquake",
+      "model": "fusion",
+      "temperature": 1.0442983750043484,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    },
+    {
+      "after": {
+        "accuracy": 0.48695652173913045,
+        "brier_multiclass": 0.6258306822151296,
+        "ece_10_bins": 0.09369132304492432,
+        "macro_f1": 0.3289600013417449,
+        "mean_top_confidence": 0.5795741373364469,
+        "n": 1380,
+        "nll": 1.240302572651108,
+        "weighted_f1": 0.4859291468684373
+      },
+      "before": {
+        "accuracy": 0.48695652173913045,
+        "brier_multiclass": 0.628720809275133,
+        "ece_10_bins": 0.10675320692166498,
+        "macro_f1": 0.3289600013417449,
+        "mean_top_confidence": 0.5911306936106506,
+        "n": 1380,
+        "nll": 1.2438750767253695,
+        "weighted_f1": 0.4859291468684373
+      },
+      "delta_brier": -0.0028901270600033557,
+      "delta_ece": -0.013061883876740663,
+      "delta_nll": -0.003572504074261351,
+      "evaluation_records": 1380,
+      "fit_records": 11176,
+      "fitting_events": "california_wildfires,hurricane_harvey,hurricane_maria,iraq_iran_earthquake",
+      "held_out_event": "mexico_earthquake",
+      "model": "fusion",
+      "temperature": 1.0361706322595017,
+      "temperature_lower_bound": 0.5,
+      "temperature_upper_bound": 5.0
+    }
+  ],
+  "limitations": [
+    "Calibration is fitted on four Step73 development-event OOF predictions and assessed on the fifth, with no held-out evaluation labels used in the corresponding fit.",
+    "Important cross-fold dependence: base models producing calibrator-training OOF scores can have trained on the event held out for calibration assessment. Thus this is not a fully independent nested evaluation; results remain exploratory.",
+    "Alpha=0.75 was previously selected using Hurricane Irma. Neither that event nor Sri Lanka is read here.",
+    "These probability-level temperatures are fitted for OOF fold-specific models, not validated for transfer to the original all-development checkpoints.",
+    "Same-class ranking and argmax predictions are invariant under positive scalar temperature scaling. Any change in accuracy or F1 is a bug.",
+    "Single disaster events and sparse rare classes limit reliability, across-event CIs, and calibration generalization.",
+    "Calibrators are fitted on OOF probabilities, which differ from logits; clipping and the method must be reported.",
+    "No attention-based multimodal model, cross-lingual evaluation, final test access, or operational abstention claims."
+  ],
+  "model_inference_performed": false,
+  "models_retrained": false,
+  "n_calibration_fits": 15,
+  "new_calibration_fitted_on_development": true,
+  "pooled_metrics": {
+    "fusion": {
+      "event_held_out_temperature": {
+        "accuracy": 0.5442019751513221,
+        "brier_multiclass": 0.5747277141242202,
+        "ece_10_bins": 0.05066486333259047,
+        "macro_f1": 0.36093283990929614,
+        "mean_top_confidence": 0.5853873207313572,
+        "n": 12556,
+        "nll": 1.1379634143687118,
+        "weighted_f1": 0.5377429770223896
+      },
+      "uncalibrated": {
+        "accuracy": 0.5442019751513221,
+        "brier_multiclass": 0.5758406229359725,
+        "ece_10_bins": 0.062100494102107155,
+        "macro_f1": 0.36093283990929614,
+        "mean_top_confidence": 0.604210272218954,
+        "n": 12556,
+        "nll": 1.1352861630986555,
+        "weighted_f1": 0.5377429770223896
+      }
+    },
+    "image": {
+      "event_held_out_temperature": {
+        "accuracy": 0.5225390251672507,
+        "brier_multiclass": 0.6247396016189483,
+        "ece_10_bins": 0.013762386661216536,
+        "macro_f1": 0.28109874779541505,
+        "mean_top_confidence": 0.5216004031616589,
+        "n": 12556,
+        "nll": 1.2936376071966662,
+        "weighted_f1": 0.49490975657933595
+      },
+      "uncalibrated": {
+        "accuracy": 0.5225390251672507,
+        "brier_multiclass": 0.6441556177597982,
+        "ece_10_bins": 0.11894218779097641,
+        "macro_f1": 0.28109874779541505,
+        "mean_top_confidence": 0.6412996763173223,
+        "n": 12556,
+        "nll": 1.354981722244313,
+        "weighted_f1": 0.49490975657933595
+      }
+    },
+    "text": {
+      "event_held_out_temperature": {
+        "accuracy": 0.520786874800892,
+        "brier_multiclass": 0.619771368905498,
+        "ece_10_bins": 0.034361950486471234,
+        "macro_f1": 0.35232805999066213,
+        "mean_top_confidence": 0.5551488252873633,
+        "n": 12556,
+        "nll": 1.283768062969664,
+        "weighted_f1": 0.5161289413592679
+      },
+      "uncalibrated": {
+        "accuracy": 0.520786874800892,
+        "brier_multiclass": 0.6489779652474732,
+        "ece_10_bins": 0.15501253070435647,
+        "macro_f1": 0.35232805999066213,
+        "mean_top_confidence": 0.6757994055052485,
+        "n": 12556,
+        "nll": 1.3389183711688717,
+        "weighted_f1": 0.5161289413592679
+      }
+    }
+  },
+  "record_count": 12556,
+  "source_sha256": {
+    "event_counts": {
+      "california_wildfires": 1589,
+      "hurricane_harvey": 4434,
+      "hurricane_maria": 4556,
+      "iraq_iran_earthquake": 597,
+      "mexico_earthquake": 1380
+    },
+    "step83_integrity_sha256": "575cb6cd695686b0f49d2ddefa2e820d8e21dc11e9d685f76407240f23190e7b",
+    "step83_report_sha256": "7f23578da81347071c12b070447328f6e4eb397412e7a50605690f05f4a592db",
+    "step83_upstream": {
+      "oof_n": 12556,
+      "step81": {
+        "integrity_sha256": "3b64e99557cbd809c0e142b60822125dfbf82ce0316dc4466c11815633e6ea41",
+        "probabilities_sha256": "1a2867a34d63ed7b4cad2a586058851528f5a106b5cfa04f441b566c304f69da",
+        "report_sha256": "efa9d3b882134ef2d6a062e80b7066e60b5699880a43c6df3b8d5fef80999c19"
+      },
+      "step82": {
+        "integrity_sha256": "a91c8173fc489784906672fc6589ac967c15511fb5a2d110a1a8d5d78b236508",
+        "probabilities_sha256": "73c9a1edda938301bc873514205842696271c15bd6667863ac3b7aeacc95c28c",
+        "report_sha256": "84d274ae23db10cdd60d1ec2904d79dd9d49ff520aab0b3b7405deda473a992e"
+      },
+      "text_weight": 0.75,
+      "train_manifest_sha256": "833460b1b7d2368f93987f8cc46b275036105a5c78a0b41e7b8488401819e5c2",
+      "training_event_counts": {
+        "california_wildfires": 1589,
+        "hurricane_harvey": 4434,
+        "hurricane_maria": 4556,
+        "iraq_iran_earthquake": 597,
+        "mexico_earthquake": 1380
+      }
+    }
+  },
+  "stage": 84,
+  "status": "EVENT_AWARE_OOF_TEMPERATURE_ANALYSIS_COMPLETE",
+  "task": "CrisisMMD humanitarian eight-class classification",
+  "temperature_search_interval": [
+    0.5,
+    5.0
+  ],
+  "test_records_read": false,
+  "validation_records_read": false
+}

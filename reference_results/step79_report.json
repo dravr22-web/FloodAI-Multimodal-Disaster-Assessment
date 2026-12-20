@@ -1,0 +1,87 @@
+{
+  "baseline_replay_disagreements": {
+    "image": 2,
+    "text": 6
+  },
+  "calibration_fitted": false,
+  "checkpoint_sha256": {
+    "image_checkpoint": "58aa63ced287582e8ce49fc7fa831eaec14f1108955770c9bc18335a23ea8da4",
+    "text_checkpoint_config": "676724adfa1a2c5cebe7606bc3544d6dbdb2ffd035e8b29e2c1c1020f7dfdb6f"
+  },
+  "created_utc": "2026-11-22T05:08:38.918164+00:00",
+  "descriptive_validation_metrics": {
+    "fusion": {
+      "accuracy": 0.5750444049733571,
+      "brier_multiclass": 0.5396033861613246,
+      "ece_10_bins": 0.034923262952886294,
+      "mean_top_confidence": 0.6029422383945826,
+      "nll": 1.0286592709084317
+    },
+    "image": {
+      "accuracy": 0.5508436944937833,
+      "brier_multiclass": 0.609232512367432,
+      "ece_10_bins": 0.11267470296392094,
+      "mean_top_confidence": 0.6635183974577042,
+      "nll": 1.2294970203902635
+    },
+    "text": {
+      "accuracy": 0.5512877442273535,
+      "brier_multiclass": 0.6057447926230902,
+      "ece_10_bins": 0.11360636077546624,
+      "mean_top_confidence": 0.6646015820942052,
+      "nll": 1.1926770820123107
+    }
+  },
+  "frozen_fusion_text_weight": 0.75,
+  "fusion_weight_tuned": false,
+  "limitations": [
+    "Original logits and full execution traces of initial Step74/75 evaluation are not present in these saved probability files; 6/2 replay discrepancies cannot be causally explained by this audit.",
+    "The replay top-two probability margin is a diagnostic, not evidence that mixed precision or preprocessing caused the discrepancy.",
+    "The Step77 fusion coefficient was selected on the SAME Hurricane Irma validation event: ECE, bootstrap and class results are descriptive/post-selection.",
+    "No temperature scaling or other calibration fitting performed. Measuring ECE does not make probabilities calibrated.",
+    "Calibration on Hurricane Irma would reuse the fusion-selection dataset; report it only as exploratory if ever performed.",
+    "A separate calibration/development partition and a new genuinely independent event evaluation would be preferable for confirmatory claims.",
+    "Sri Lanka test event remains unaccessed; visible publisher annotations make this a prospectively reserved, not blind, test.",
+    "Single validation event, single model seeds, rare classes and untested semantic/perceptual near duplicates limit inference.",
+    "English-dominant data do not establish cross-lingual performance."
+  ],
+  "model_inference_performed": false,
+  "model_training_performed": false,
+  "readiness": {
+    "calibration_data_independent_of_alpha_selection": false,
+    "calibration_ready_for_confirmatory_claim": false,
+    "frozen_probabilities_integrity_verified": true,
+    "holdout_test_remains_prospectively_reserved": true,
+    "independent_calibration_event_available_in_current_validation": false,
+    "next_protocol": "Build calibration predictions from development-only training events via group-disjoint out-of-fold or a separately reserved calibration event, then freeze all choices before evaluating a new independent event. Existing validation is already used for fusion selection.",
+    "original_vs_replay_discrepancies_reproduced": true
+  },
+  "replay_disagreement_rows": 8,
+  "source_sha256": {
+    "extraction": "3aed943cf5f2c28daf500179807ebd0c40181c274f963b8d43c4e6533dbab837",
+    "fusion_grid": "3c5271b918ba61f817114480695b0a5835f67bc89b5e41a6b6a3d9d85868533f",
+    "fusion_prob": "9864fd381b7433b0bac6ccffdd69aa6157f3d0ec49a5a4b6b90e423c4f687252",
+    "image_checkpoint": "58aa63ced287582e8ce49fc7fa831eaec14f1108955770c9bc18335a23ea8da4",
+    "image_original": "15c663b0cc3d585b4a5e26791504a47e45658fbba329ace69eb469b1a88d1d16",
+    "image_prob": "59aa3cf6bd394bddb519ce8cdf8dcc60978cc67c4ee8814fc74652ba959fd5b4",
+    "manifest": "7b2d3569c14ec25076c115d03a6c5f0cfb4886477d85579508a283b69b7b29c9",
+    "replay_disagreements": "fbfff14e81cda89429521cebf0a2efe4c943d56bde122224eb8ebe285a8c9efb",
+    "step73_integrity": "dd889d76662f810c3974e3435579b55c092f305de4895c80e6d9e3a8d3eb517c",
+    "step73_report": "c85f61066f6d63b35f56166313c637db13f5704ceaaec3eb147614a901191db8",
+    "step74_report": "8bf0e062474bf6c46e341f7c1f2c13ea2830b900d0aa184b4c5caed26dbd7009",
+    "step75_report": "b137b28ed19bb227a0485e167b2eb514be774e0d142f79fd3e5d500cf664c0c2",
+    "step77_integrity": "abc97eb618eff14112e593f19300c295a1f7a210de525f51bf872281d8db94bc",
+    "step77_report": "416cde0ebeae1cfe6e3fb6a4ffba64f092c61bf2e8d46aad87216db0d82ffdee",
+    "step78_integrity": "84077571301de0dc7ccff3f46abe0886c21b49f9a1b148a820b015eb44f9aeb1",
+    "step78_report": "51fe46e7187081ec103fb54c5cbe83692f15e02f29ceb936359336e77a2ca46c",
+    "text_checkpoint_config": "676724adfa1a2c5cebe7606bc3544d6dbdb2ffd035e8b29e2c1c1020f7dfdb6f",
+    "text_original": "eed738880e927d0d98001fd4a7de535b4b99d748ef56ce3957879695f74986e5",
+    "text_prob": "5fddc6ee87ac50053e418e9fecbb654ea4d9259cbf8367db68fc5066e28a9cd5"
+  },
+  "stage": 79,
+  "status": "READ_ONLY_PROVENANCE_AND_CALIBRATION_READINESS_COMPLETE",
+  "test_accessed": false,
+  "test_event_reserved": "srilanka_floods",
+  "validation_event": "hurricane_irma",
+  "validation_n": 4504
+}

@@ -1,0 +1,74 @@
+{
+  "calibration_fitted": false,
+  "confirmatory_generalization_established": false,
+  "created_utc": "2026-11-22T14:07:32.592197+00:00",
+  "development_records": 12556,
+  "frozen_image_checkpoint_sha256": "58aa63ced287582e8ce49fc7fa831eaec14f1108955770c9bc18335a23ea8da4",
+  "frozen_text_checkpoint_sha256": "6f01fd322074e557b4e30d513dac1de79eb40cab9fa5a8f195afd14eac74ca6d",
+  "gates": [
+    {
+      "detail": "Step86 source chain and primary 75:25 uncalibrated rule verified",
+      "gate": "locked_development_decision",
+      "status": "PASS"
+    },
+    {
+      "detail": "Full-training text and image weight artifacts hashed and anchored to source evidence",
+      "gate": "model_artifact_sha256",
+      "status": "PASS"
+    },
+    {
+      "detail": "XLM-R maxlen 128; Swin-T 224px ImageNet normalization documented",
+      "gate": "preprocessing_specification",
+      "status": "PASS"
+    },
+    {
+      "detail": "Hurricane Irma selected the fusion alpha; its metrics are post-selection",
+      "gate": "single_event_validation_selection",
+      "status": "CAUTION"
+    },
+    {
+      "detail": "Sri Lanka publisher labels were previously visible; one-time evaluation is not strictly blinded",
+      "gate": "reserved_test_not_blind",
+      "status": "CAUTION"
+    },
+    {
+      "detail": "23 missing/found and 134 vehicle damage development examples, zero OOF fusion predictions",
+      "gate": "rare_class_support",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "Semantic/text/image near-duplicate audit across event boundaries not complete",
+      "gate": "near_duplicate_screening",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "Fold-specific OOF calibrators not transferable by assumption; uncalibrated baseline selected",
+      "gate": "calibration_transfer",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "No genuine multilingual assessment or trainable attention fusion",
+      "gate": "cross_lingual_and_attention",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "detail": "Step87 is a protocol lock only and never reads Sri Lanka data",
+      "gate": "one_time_test_execution",
+      "status": "BLOCKED"
+    }
+  ],
+  "image_weight": 0.25,
+  "inference_performed": false,
+  "primary_probabilities": "uncalibrated",
+  "reserved_event": "srilanka_floods",
+  "stage": 87,
+  "status": "FINAL_EVALUATION_PROTOCOL_LOCKED_TEST_NOT_RUN",
+  "step86_report_sha256": "e5ff4eb76b4a21b51b461338563313d5bbdac80a352e77991eaa9b1a00163646",
+  "summary": "Evaluation design frozen; execution intentionally blocked. A new independent event with unseen annotations is preferable.",
+  "test_evaluation_performed": false,
+  "test_records_read": false,
+  "text_weight": 0.75,
+  "training_performed": false,
+  "validation_event": "hurricane_irma",
+  "validation_records_read": false
+}

@@ -1,0 +1,626 @@
+{
+  "calibration_fitted": false,
+  "confidence_diagnostics": {
+    "fusion": {
+      "ece_10_bins": 0.034923262952886294,
+      "mean_accuracy": 0.5750444049733571,
+      "mean_top_confidence": 0.6029422383945826,
+      "note": "Descriptive uncalibrated confidence diagnostics; no temperature fitting or calibration claim",
+      "rmsce_10_bins": 0.03874302667318364
+    },
+    "image": {
+      "ece_10_bins": 0.11267470296392094,
+      "mean_accuracy": 0.5508436944937833,
+      "mean_top_confidence": 0.6635183974577042,
+      "note": "Descriptive uncalibrated confidence diagnostics; no temperature fitting or calibration claim",
+      "rmsce_10_bins": 0.12135790374373594
+    },
+    "text": {
+      "ece_10_bins": 0.11360636077546624,
+      "mean_accuracy": 0.5512877442273535,
+      "mean_top_confidence": 0.6646015820942052,
+      "note": "Descriptive uncalibrated confidence diagnostics; no temperature fitting or calibration claim",
+      "rmsce_10_bins": 0.12540144675137738
+    }
+  },
+  "created_utc": "2026-11-22T04:41:16.806157+00:00",
+  "frozen_text_weight": 0.75,
+  "fusion_tuning_performed": false,
+  "fusion_vs_text_changed_count": 388,
+  "group_bootstrap": {
+    "bootstrap_resamples": 1000,
+    "fusion_minus_text_macro_f1_delta_pp": 1.3298631566208918,
+    "identity_group_count": 4021,
+    "percentile_95ci_pp": [
+      0.5534216921522022,
+      2.099330920514875
+    ],
+    "seed": 42,
+    "warning": "Post-selection conditional interval on the SAME validation event; not independent significance or across-event generalization"
+  },
+  "inference_performed": false,
+  "limitations": [
+    "All analysis uses Hurricane Irma validation, already used for selection of alpha=0.75; retrospective statistical tests and bootstraps are post-selection and not confirmatory.",
+    "The 10-bin ECE is a diagnostic of uncalibrated outputs; no calibration model has been fitted.",
+    "Identity-group bootstrap is conditional on a single disaster event and cannot measure between-event generalization.",
+    "Confidence-based selective risk is descriptive; no operational abstention rule selected or tested.",
+    "Rare classes have very low support. No cross-lingual evaluation performed.",
+    "No independent Sri Lanka test used, no new training, no inference, no new weight or threshold selection.",
+    "Exact identity-group disjointness does not establish absence of semantic or perceptual near-duplicates."
+  ],
+  "model_metrics": {
+    "fusion": {
+      "accuracy": 0.5750444049733571,
+      "brier_multiclass": 0.5396033861613246,
+      "confusion_matrix": [
+        [
+          20,
+          14,
+          2,
+          0,
+          21,
+          28,
+          12,
+          0
+        ],
+        [
+          15,
+          282,
+          4,
+          0,
+          70,
+          183,
+          45,
+          1
+        ],
+        [
+          2,
+          1,
+          25,
+          0,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          17,
+          113,
+          11,
+          0,
+          914,
+          408,
+          182,
+          0
+        ],
+        [
+          27,
+          112,
+          7,
+          0,
+          334,
+          934,
+          72,
+          0
+        ],
+        [
+          7,
+          34,
+          1,
+          0,
+          73,
+          66,
+          415,
+          0
+        ],
+        [
+          2,
+          12,
+          3,
+          0,
+          3,
+          15,
+          3,
+          0
+        ]
+      ],
+      "macro_f1": 0.38394794583904435,
+      "n": 4504,
+      "nll": 1.0286592709084317,
+      "per_class_f1": {
+        "affected_individuals": 0.21390374331550802,
+        "infrastructure_and_utility_damage": 0.4828767123287671,
+        "injured_or_dead_people": 0.5555555555555556,
+        "missing_or_found_people": 0.0,
+        "not_humanitarian": 0.5956337569240795,
+        "other_relevant_information": 0.5981428113992956,
+        "rescue_volunteering_or_donation_effort": 0.6254709871891485,
+        "vehicle_damage": 0.0
+      },
+      "weighted_f1": 0.5711520209366377
+    },
+    "image": {
+      "accuracy": 0.5508436944937833,
+      "brier_multiclass": 0.609232512367432,
+      "confusion_matrix": [
+        [
+          13,
+          23,
+          0,
+          0,
+          38,
+          9,
+          14,
+          0
+        ],
+        [
+          2,
+          300,
+          0,
+          0,
+          156,
+          91,
+          40,
+          11
+        ],
+        [
+          1,
+          8,
+          0,
+          0,
+          15,
+          9,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          62,
+          0,
+          0,
+          1312,
+          141,
+          125,
+          2
+        ],
+        [
+          11,
+          141,
+          1,
+          0,
+          607,
+          640,
+          84,
+          2
+        ],
+        [
+          11,
+          41,
+          0,
+          0,
+          280,
+          53,
+          209,
+          2
+        ],
+        [
+          0,
+          16,
+          0,
+          0,
+          3,
+          7,
+          5,
+          7
+        ]
+      ],
+      "macro_f1": 0.3097129437756466,
+      "n": 4504,
+      "nll": 1.2294970203902635,
+      "per_class_f1": {
+        "affected_individuals": 0.18840579710144928,
+        "infrastructure_and_utility_damage": 0.5037783375314862,
+        "injured_or_dead_people": 0.0,
+        "missing_or_found_people": 0.0,
+        "not_humanitarian": 0.6461462693917754,
+        "other_relevant_information": 0.5254515599343186,
+        "rescue_volunteering_or_donation_effort": 0.3881151346332405,
+        "vehicle_damage": 0.22580645161290322
+      },
+      "weighted_f1": 0.5337858040524649
+    },
+    "text": {
+      "accuracy": 0.5512877442273535,
+      "brier_multiclass": 0.6057447926230902,
+      "confusion_matrix": [
+        [
+          26,
+          12,
+          2,
+          0,
+          18,
+          29,
+          10,
+          0
+        ],
+        [
+          22,
+          273,
+          7,
+          0,
+          58,
+          195,
+          45,
+          0
+        ],
+        [
+          2,
+          2,
+          25,
+          0,
+          4,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          32,
+          132,
+          11,
+          0,
+          788,
+          475,
+          207,
+          0
+        ],
+        [
+          38,
+          128,
+          9,
+          0,
+          278,
+          953,
+          80,
+          0
+        ],
+        [
+          11,
+          33,
+          1,
+          0,
+          54,
+          79,
+          418,
+          0
+        ],
+        [
+          3,
+          12,
+          3,
+          0,
+          2,
+          16,
+          2,
+          0
+        ]
+      ],
+      "macro_f1": 0.37064931427283543,
+      "n": 4504,
+      "nll": 1.1926770820123107,
+      "per_class_f1": {
+        "affected_individuals": 0.22413793103448276,
+        "infrastructure_and_utility_damage": 0.45805369127516776,
+        "injured_or_dead_people": 0.5263157894736842,
+        "missing_or_found_people": 0.0,
+        "not_humanitarian": 0.5529824561403509,
+        "other_relevant_information": 0.5889987639060569,
+        "rescue_volunteering_or_donation_effort": 0.6147058823529412,
+        "vehicle_damage": 0.0
+      },
+      "weighted_f1": 0.5478064581890769
+    }
+  },
+  "original_vs_checkpoint_replay_disagreements": {
+    "image": 2,
+    "text": 6
+  },
+  "paired_outcomes": {
+    "fusion_vs_image": {
+      "a_only_correct": 918,
+      "accuracy_difference_pp": 2.420071047957373,
+      "b_only_correct": 809,
+      "both_correct": 1672,
+      "both_wrong": 1105,
+      "macro_f1_difference_pp": 7.423500206339773,
+      "mcnemar_exact_two_sided_p": 0.009334585637599488
+    },
+    "fusion_vs_text": {
+      "a_only_correct": 206,
+      "accuracy_difference_pp": 2.3756660746003577,
+      "b_only_correct": 99,
+      "both_correct": 2384,
+      "both_wrong": 1815,
+      "macro_f1_difference_pp": 1.3298631566208918,
+      "mcnemar_exact_two_sided_p": 8.692330936456077e-10
+    },
+    "text_vs_image": {
+      "a_only_correct": 1005,
+      "accuracy_difference_pp": 0.0444049733570151,
+      "b_only_correct": 1003,
+      "both_correct": 1478,
+      "both_wrong": 1018,
+      "macro_f1_difference_pp": 6.093637049718881,
+      "mcnemar_exact_two_sided_p": 0.9821965513316495
+    }
+  },
+  "per_class_help_harm": [
+    {
+      "fusion_f1": 0.21390374331550802,
+      "fusion_harmed_text_correct": 6,
+      "fusion_rescued_text_errors": 0,
+      "fusion_vs_text_f1_pp": -1.0234187718974748,
+      "image_f1": 0.18840579710144928,
+      "label": "affected_individuals",
+      "support": 97,
+      "text_f1": 0.22413793103448276
+    },
+    {
+      "fusion_f1": 0.4828767123287671,
+      "fusion_harmed_text_correct": 11,
+      "fusion_rescued_text_errors": 20,
+      "fusion_vs_text_f1_pp": 2.482302105359935,
+      "image_f1": 0.5037783375314862,
+      "label": "infrastructure_and_utility_damage",
+      "support": 600,
+      "text_f1": 0.45805369127516776
+    },
+    {
+      "fusion_f1": 0.5555555555555556,
+      "fusion_harmed_text_correct": 0,
+      "fusion_rescued_text_errors": 0,
+      "fusion_vs_text_f1_pp": 2.92397660818714,
+      "image_f1": 0.0,
+      "label": "injured_or_dead_people",
+      "support": 37,
+      "text_f1": 0.5263157894736842
+    },
+    {
+      "fusion_f1": 0.0,
+      "fusion_harmed_text_correct": 0,
+      "fusion_rescued_text_errors": 0,
+      "fusion_vs_text_f1_pp": 0.0,
+      "image_f1": 0.0,
+      "label": "missing_or_found_people",
+      "support": 5,
+      "text_f1": 0.0
+    },
+    {
+      "fusion_f1": 0.5956337569240795,
+      "fusion_harmed_text_correct": 8,
+      "fusion_rescued_text_errors": 134,
+      "fusion_vs_text_f1_pp": 4.2651300783728585,
+      "image_f1": 0.6461462693917754,
+      "label": "not_humanitarian",
+      "support": 1645,
+      "text_f1": 0.5529824561403509
+    },
+    {
+      "fusion_f1": 0.5981428113992956,
+      "fusion_harmed_text_correct": 61,
+      "fusion_rescued_text_errors": 42,
+      "fusion_vs_text_f1_pp": 0.9144047493238716,
+      "image_f1": 0.5254515599343186,
+      "label": "other_relevant_information",
+      "support": 1486,
+      "text_f1": 0.5889987639060569
+    },
+    {
+      "fusion_f1": 0.6254709871891485,
+      "fusion_harmed_text_correct": 13,
+      "fusion_rescued_text_errors": 10,
+      "fusion_vs_text_f1_pp": 1.0765104836207295,
+      "image_f1": 0.3881151346332405,
+      "label": "rescue_volunteering_or_donation_effort",
+      "support": 596,
+      "text_f1": 0.6147058823529412
+    },
+    {
+      "fusion_f1": 0.0,
+      "fusion_harmed_text_correct": 0,
+      "fusion_rescued_text_errors": 0,
+      "fusion_vs_text_f1_pp": 0.0,
+      "image_f1": 0.22580645161290322,
+      "label": "vehicle_damage",
+      "support": 38,
+      "text_f1": 0.0
+    }
+  ],
+  "reserved_test_event": "srilanka_floods",
+  "selective_risk": {
+    "fusion": [
+      {
+        "accuracy": 0.5750444049733571,
+        "coverage": 1.0,
+        "requested_coverage": 1.0,
+        "retained_n": 4504,
+        "selective_error_rate": 0.424955595026643
+      },
+      {
+        "accuracy": 0.6002960769800149,
+        "coverage": 0.8998667850799289,
+        "requested_coverage": 0.9,
+        "retained_n": 4053,
+        "selective_error_rate": 0.3997039230199852
+      },
+      {
+        "accuracy": 0.6250346933111296,
+        "coverage": 0.7999555950266429,
+        "requested_coverage": 0.8,
+        "retained_n": 3603,
+        "selective_error_rate": 0.3749653066888704
+      },
+      {
+        "accuracy": 0.6579949238578681,
+        "coverage": 0.6998223801065719,
+        "requested_coverage": 0.7,
+        "retained_n": 3152,
+        "selective_error_rate": 0.342005076142132
+      },
+      {
+        "accuracy": 0.7260213143872114,
+        "coverage": 0.5,
+        "requested_coverage": 0.5,
+        "retained_n": 2252,
+        "selective_error_rate": 0.27397868561278865
+      },
+      {
+        "accuracy": 0.8112509252405625,
+        "coverage": 0.299955595026643,
+        "requested_coverage": 0.3,
+        "retained_n": 1351,
+        "selective_error_rate": 0.18874907475943745
+      }
+    ],
+    "image": [
+      {
+        "accuracy": 0.5508436944937833,
+        "coverage": 1.0,
+        "requested_coverage": 1.0,
+        "retained_n": 4504,
+        "selective_error_rate": 0.4491563055062167
+      },
+      {
+        "accuracy": 0.5761164569454725,
+        "coverage": 0.8998667850799289,
+        "requested_coverage": 0.9,
+        "retained_n": 4053,
+        "selective_error_rate": 0.4238835430545275
+      },
+      {
+        "accuracy": 0.6022758812101027,
+        "coverage": 0.7999555950266429,
+        "requested_coverage": 0.8,
+        "retained_n": 3603,
+        "selective_error_rate": 0.39772411878989733
+      },
+      {
+        "accuracy": 0.6221446700507615,
+        "coverage": 0.6998223801065719,
+        "requested_coverage": 0.7,
+        "retained_n": 3152,
+        "selective_error_rate": 0.3778553299492386
+      },
+      {
+        "accuracy": 0.6758436944937833,
+        "coverage": 0.5,
+        "requested_coverage": 0.5,
+        "retained_n": 2252,
+        "selective_error_rate": 0.3241563055062167
+      },
+      {
+        "accuracy": 0.7253886010362695,
+        "coverage": 0.299955595026643,
+        "requested_coverage": 0.3,
+        "retained_n": 1351,
+        "selective_error_rate": 0.27461139896373055
+      }
+    ],
+    "text": [
+      {
+        "accuracy": 0.5512877442273535,
+        "coverage": 1.0,
+        "requested_coverage": 1.0,
+        "retained_n": 4504,
+        "selective_error_rate": 0.44871225577264656
+      },
+      {
+        "accuracy": 0.5741426104120405,
+        "coverage": 0.8998667850799289,
+        "requested_coverage": 0.9,
+        "retained_n": 4053,
+        "selective_error_rate": 0.42585738958795955
+      },
+      {
+        "accuracy": 0.6000555092978074,
+        "coverage": 0.7999555950266429,
+        "requested_coverage": 0.8,
+        "retained_n": 3603,
+        "selective_error_rate": 0.3999444907021926
+      },
+      {
+        "accuracy": 0.6192893401015228,
+        "coverage": 0.6998223801065719,
+        "requested_coverage": 0.7,
+        "retained_n": 3152,
+        "selective_error_rate": 0.38071065989847713
+      },
+      {
+        "accuracy": 0.6820603907637656,
+        "coverage": 0.5,
+        "requested_coverage": 0.5,
+        "retained_n": 2252,
+        "selective_error_rate": 0.31793960923623443
+      },
+      {
+        "accuracy": 0.7520355292376018,
+        "coverage": 0.299955595026643,
+        "requested_coverage": 0.3,
+        "retained_n": 1351,
+        "selective_error_rate": 0.24796447076239822
+      }
+    ]
+  },
+  "source_sha256": {
+    "extraction": "3aed943cf5f2c28daf500179807ebd0c40181c274f963b8d43c4e6533dbab837",
+    "fusion_grid": "3c5271b918ba61f817114480695b0a5835f67bc89b5e41a6b6a3d9d85868533f",
+    "fusion_integrity": "abc97eb618eff14112e593f19300c295a1f7a210de525f51bf872281d8db94bc",
+    "fusion_prob": "9864fd381b7433b0bac6ccffdd69aa6157f3d0ec49a5a4b6b90e423c4f687252",
+    "fusion_report": "416cde0ebeae1cfe6e3fb6a4ffba64f092c61bf2e8d46aad87216db0d82ffdee",
+    "image_original": "15c663b0cc3d585b4a5e26791504a47e45658fbba329ace69eb469b1a88d1d16",
+    "image_prob": "59aa3cf6bd394bddb519ce8cdf8dcc60978cc67c4ee8814fc74652ba959fd5b4",
+    "image_report": "b137b28ed19bb227a0485e167b2eb514be774e0d142f79fd3e5d500cf664c0c2",
+    "lock_integrity": "dd889d76662f810c3974e3435579b55c092f305de4895c80e6d9e3a8d3eb517c",
+    "lock_report": "c85f61066f6d63b35f56166313c637db13f5704ceaaec3eb147614a901191db8",
+    "manifest": "7b2d3569c14ec25076c115d03a6c5f0cfb4886477d85579508a283b69b7b29c9",
+    "text_original": "eed738880e927d0d98001fd4a7de535b4b99d748ef56ce3957879695f74986e5",
+    "text_prob": "5fddc6ee87ac50053e418e9fecbb654ea4d9259cbf8367db68fc5066e28a9cd5",
+    "text_report": "8bf0e062474bf6c46e341f7c1f2c13ea2830b900d0aa184b4c5caed26dbd7009"
+  },
+  "stage": 78,
+  "status": "READ_ONLY_VALIDATION_RELIABILITY_AUDIT_COMPLETE",
+  "test_accessed": false,
+  "training_performed": false,
+  "validation_event": "hurricane_irma",
+  "validation_n": 4504,
+  "validation_selection_already_occurred_in_step77": true
+}

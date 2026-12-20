@@ -1,0 +1,12 @@
+name: Static reproducibility checks
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify sources and frozen metric identities
+        run: python tests/test_repository.py

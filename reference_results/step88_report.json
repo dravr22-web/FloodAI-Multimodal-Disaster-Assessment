@@ -1,0 +1,61 @@
+{
+  "all_image_fingerprints_complete": true,
+  "created_utc": "2026-11-22T14:25:18.582697+00:00",
+  "cross_partition_pair_count": 521,
+  "flagged_records_by_partition": {
+    "test": 12,
+    "train": 179,
+    "validation": 131
+  },
+  "image_dhash_max_distance": 5,
+  "image_fingerprint_failures": 0,
+  "label_access_caveat": "CSV source contains label column. Script parses rows but explicitly discards label values; this is metadata/content access, NOT a strictly blind test.",
+  "limitations": [
+    "Lexical SimHash is not semantic embedding similarity and can miss paraphrases, translations, and short texts.",
+    "Image dHash can miss crops, rotations, overlays, screenshots, or heavily edited images.",
+    "A flagged image/text candidate may be legitimate reuse of generic disaster visuals; human review required.",
+    "SHA-256 and exact-identity checks are reproducible; perceptual thresholds are heuristic and not a proof of independence.",
+    "The original event test is historically annotation-exposed, not blind; this script does not access labels as a variable or evaluate models.",
+    "If any image decode fails, no completeness claim may be made.",
+    "The present audit checks humanitarian task only, not all other task manifests."
+  ],
+  "model_inference_performed": false,
+  "near_duplicate_clearance_established": false,
+  "pair_counts_by_detection_type": {
+    "exact_identity": 0,
+    "exact_image_bytes": 245,
+    "exact_text": 3,
+    "near_image_dhash": 199,
+    "near_text": 75
+  },
+  "partition_record_counts": {
+    "test": 1022,
+    "train": 12556,
+    "validation": 4504
+  },
+  "reserved_test_labels_used": false,
+  "reserved_test_metadata_accessed": true,
+  "scopes": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "source_csv_contains_labels": true,
+  "source_sha256": {
+    "results/step73_crisismmd_event_lock/humanitarian_test.csv": "3140869d3e0bae207e81c25b55115f0a9695e96157f110a84c5918470a532c54",
+    "results/step73_crisismmd_event_lock/humanitarian_train.csv": "833460b1b7d2368f93987f8cc46b275036105a5c78a0b41e7b8488401819e5c2",
+    "results/step73_crisismmd_event_lock/humanitarian_validation.csv": "7b2d3569c14ec25076c115d03a6c5f0cfb4886477d85579508a283b69b7b29c9",
+    "results/step73_crisismmd_event_lock/step73_integrity.json": "dd889d76662f810c3974e3435579b55c092f305de4895c80e6d9e3a8d3eb517c",
+    "results/step73_crisismmd_event_lock/step73_report.json": "c85f61066f6d63b35f56166313c637db13f5704ceaaec3eb147614a901191db8",
+    "results/step87_crisismmd_one_time_protocol_lock/step87_integrity.json": "724fa584978a87ad4e664a90593aa4ae7332890b3b290e16338c1cdb51f30e79",
+    "results/step87_crisismmd_one_time_protocol_lock/step87_report.json": "b033638ad64616886f74a7aa13cd1e8502aba931159faf444c1245765d34d52d"
+  },
+  "stage": 88,
+  "status": "CROSS_EVENT_NEAR_DUPLICATE_AUDIT_COMPLETE",
+  "test_predictions_generated": false,
+  "test_ready_for_confirmatory_claim": false,
+  "text_simhash_max_distance": 3,
+  "training_performed": false,
+  "unique_image_paths_hashed": 18082,
+  "validation_labels_used": false
+}

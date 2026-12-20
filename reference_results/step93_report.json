@@ -1,0 +1,1665 @@
+{
+  "bootstrap": {
+    "fusion": {
+      "macro_f1_95_interval": [
+        0.3861448163879408,
+        0.4666987832595605
+      ],
+      "method": "1000 identity-row bootstrap replicates within single target event; descriptive only",
+      "seed": 42
+    },
+    "image": {
+      "macro_f1_95_interval": [
+        0.26249163373497625,
+        0.41736766472590514
+      ],
+      "method": "1000 identity-row bootstrap replicates within single target event; descriptive only",
+      "seed": 42
+    },
+    "text": {
+      "macro_f1_95_interval": [
+        0.3605700503218736,
+        0.4449637111730601
+      ],
+      "method": "1000 identity-row bootstrap replicates within single target event; descriptive only",
+      "seed": 42
+    }
+  },
+  "created_utc": "2026-11-22T14:56:01.359312+00:00",
+  "dataset_manifest_sha256": "3140869d3e0bae207e81c25b55115f0a9695e96157f110a84c5918470a532c54",
+  "event": "srilanka_floods",
+  "fusion_weights_changed": false,
+  "limitations": [
+    "Sri Lanka is one event and original publisher labels were historically exposed; cannot claim strict blindness.",
+    "Step88 flagged 12 potentially overlapping test records, including four literal matches; human review remains unresolved.",
+    "Subset metrics are descriptive sensitivity checks, NOT a substitute for the all-record primary result.",
+    "Not a test of multilingual transfer, end-to-end attention fusion or humanitarian ranking.",
+    "Bootstrap resamples records within one disaster event and cannot quantify across-disaster variability."
+  ],
+  "paired_correctness": {
+    "fusion_vs_image": {
+      "fusion_correct_baseline_wrong": 165,
+      "fusion_wrong_baseline_correct": 111
+    },
+    "fusion_vs_text": {
+      "fusion_correct_baseline_wrong": 17,
+      "fusion_wrong_baseline_correct": 5
+    }
+  },
+  "predeclared_candidate_sensitivities": {
+    "fusion": {
+      "unflagged_any_candidate": {
+        "accuracy": 0.7742574257425743,
+        "brier_multiclass": 0.30816329248608026,
+        "confusion_matrix": [
+          [
+            10,
+            4,
+            0,
+            0,
+            3,
+            4,
+            7,
+            0
+          ],
+          [
+            2,
+            31,
+            9,
+            0,
+            4,
+            9,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            2,
+            17,
+            7,
+            0,
+            593,
+            44,
+            48,
+            0
+          ],
+          [
+            1,
+            9,
+            1,
+            0,
+            10,
+            37,
+            7,
+            0
+          ],
+          [
+            0,
+            5,
+            2,
+            0,
+            6,
+            8,
+            100,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "ece_10_bins": 0.05509835300172375,
+        "macro_f1": 0.4297578227772273,
+        "macro_precision": 0.41868395085306853,
+        "macro_recall": 0.5070691806595145,
+        "mean_confidence": 0.7325071152336664,
+        "n": 1010,
+        "nll": 0.6327924829819341,
+        "per_class": [
+          {
+            "f1": 0.46511627906976744,
+            "label": "affected_individuals",
+            "precision": 0.6666666666666666,
+            "recall": 0.35714285714285715,
+            "support": 28
+          },
+          {
+            "f1": 0.4626865671641791,
+            "label": "infrastructure_and_utility_damage",
+            "precision": 0.45588235294117646,
+            "recall": 0.4696969696969697,
+            "support": 66
+          },
+          {
+            "f1": 0.5,
+            "label": "injured_or_dead_people",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "support": 11
+          },
+          {
+            "f1": 0.0,
+            "label": "missing_or_found_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "f1": 0.8937452901281085,
+            "label": "not_humanitarian",
+            "precision": 0.9626623376623377,
+            "recall": 0.8340365682137834,
+            "support": 711
+          },
+          {
+            "f1": 0.4431137724550898,
+            "label": "other_relevant_information",
+            "precision": 0.3627450980392157,
+            "recall": 0.5692307692307692,
+            "support": 65
+          },
+          {
+            "f1": 0.6734006734006734,
+            "label": "rescue_volunteering_or_donation_effort",
+            "precision": 0.5681818181818182,
+            "recall": 0.8264462809917356,
+            "support": 121
+          },
+          {
+            "f1": 0.0,
+            "label": "vehicle_damage",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 3
+          }
+        ],
+        "weighted_f1": 0.7869280665534027
+      },
+      "unflagged_literal": {
+        "accuracy": 0.775049115913556,
+        "brier_multiclass": 0.307487958716408,
+        "confusion_matrix": [
+          [
+            10,
+            4,
+            0,
+            0,
+            3,
+            4,
+            7,
+            0
+          ],
+          [
+            2,
+            31,
+            9,
+            0,
+            4,
+            9,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            2,
+            17,
+            7,
+            0,
+            600,
+            44,
+            48,
+            0
+          ],
+          [
+            2,
+            9,
+            1,
+            0,
+            10,
+            37,
+            7,
+            0
+          ],
+          [
+            0,
+            5,
+            2,
+            0,
+            6,
+            8,
+            100,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "ece_10_bins": 0.05605445420166602,
+        "macro_f1": 0.4282454339645314,
+        "macro_precision": 0.41352805805672627,
+        "macro_recall": 0.5061933455672377,
+        "mean_confidence": 0.7322378079965108,
+        "n": 1018,
+        "nll": 0.6316924712722213,
+        "per_class": [
+          {
+            "f1": 0.45454545454545453,
+            "label": "affected_individuals",
+            "precision": 0.625,
+            "recall": 0.35714285714285715,
+            "support": 28
+          },
+          {
+            "f1": 0.4626865671641791,
+            "label": "infrastructure_and_utility_damage",
+            "precision": 0.45588235294117646,
+            "recall": 0.4696969696969697,
+            "support": 66
+          },
+          {
+            "f1": 0.5,
+            "label": "injured_or_dead_people",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "support": 11
+          },
+          {
+            "f1": 0.0,
+            "label": "missing_or_found_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "f1": 0.8948545861297539,
+            "label": "not_humanitarian",
+            "precision": 0.9630818619582665,
+            "recall": 0.8356545961002786,
+            "support": 718
+          },
+          {
+            "f1": 0.44047619047619047,
+            "label": "other_relevant_information",
+            "precision": 0.3627450980392157,
+            "recall": 0.5606060606060606,
+            "support": 66
+          },
+          {
+            "f1": 0.6734006734006734,
+            "label": "rescue_volunteering_or_donation_effort",
+            "precision": 0.5681818181818182,
+            "recall": 0.8264462809917356,
+            "support": 121
+          },
+          {
+            "f1": 0.0,
+            "label": "vehicle_damage",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 3
+          }
+        ],
+        "weighted_f1": 0.7876454705836758
+      }
+    },
+    "image": {
+      "unflagged_any_candidate": {
+        "accuracy": 0.7178217821782178,
+        "brier_multiclass": 0.39880305016336226,
+        "confusion_matrix": [
+          [
+            8,
+            1,
+            0,
+            0,
+            6,
+            4,
+            9,
+            0
+          ],
+          [
+            6,
+            28,
+            0,
+            0,
+            5,
+            13,
+            14,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            2,
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            9,
+            14,
+            1,
+            0,
+            612,
+            40,
+            35,
+            0
+          ],
+          [
+            2,
+            4,
+            0,
+            0,
+            27,
+            23,
+            9,
+            0
+          ],
+          [
+            9,
+            10,
+            0,
+            0,
+            43,
+            6,
+            53,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "ece_10_bins": 0.05592475984945147,
+        "macro_f1": 0.3488858540904231,
+        "macro_precision": 0.4050267886089304,
+        "macro_recall": 0.3369890274665879,
+        "mean_confidence": 0.6740104849090811,
+        "n": 1010,
+        "nll": 0.862776469708232,
+        "per_class": [
+          {
+            "f1": 0.25806451612903225,
+            "label": "affected_individuals",
+            "precision": 0.23529411764705882,
+            "recall": 0.2857142857142857,
+            "support": 28
+          },
+          {
+            "f1": 0.43410852713178294,
+            "label": "infrastructure_and_utility_damage",
+            "precision": 0.4444444444444444,
+            "recall": 0.42424242424242425,
+            "support": 66
+          },
+          {
+            "f1": 0.0,
+            "label": "injured_or_dead_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "f1": 0.0,
+            "label": "missing_or_found_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "f1": 0.8693181818181818,
+            "label": "not_humanitarian",
+            "precision": 0.8780487804878049,
+            "recall": 0.8607594936708861,
+            "support": 711
+          },
+          {
+            "f1": 0.2987012987012987,
+            "label": "other_relevant_information",
+            "precision": 0.25842696629213485,
+            "recall": 0.35384615384615387,
+            "support": 65
+          },
+          {
+            "f1": 0.43089430894308944,
+            "label": "rescue_volunteering_or_donation_effort",
+            "precision": 0.424,
+            "recall": 0.4380165289256198,
+            "support": 121
+          },
+          {
+            "f1": 0.5,
+            "label": "vehicle_damage",
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "support": 3
+          }
+        ],
+        "weighted_f1": 0.7198178141710257
+      },
+      "unflagged_literal": {
+        "accuracy": 0.7190569744597249,
+        "brier_multiclass": 0.39781283566424713,
+        "confusion_matrix": [
+          [
+            8,
+            1,
+            0,
+            0,
+            6,
+            4,
+            9,
+            0
+          ],
+          [
+            6,
+            28,
+            0,
+            0,
+            5,
+            13,
+            14,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            2,
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            9,
+            14,
+            1,
+            0,
+            618,
+            41,
+            35,
+            0
+          ],
+          [
+            2,
+            4,
+            0,
+            0,
+            27,
+            24,
+            9,
+            0
+          ],
+          [
+            9,
+            10,
+            0,
+            0,
+            43,
+            6,
+            53,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "ece_10_bins": 0.05483045281149606,
+        "macro_f1": 0.34982622865538,
+        "macro_precision": 0.405820555219936,
+        "macro_recall": 0.33820839622941423,
+        "mean_confidence": 0.6737149109248006,
+        "n": 1018,
+        "nll": 0.8604574591813346,
+        "per_class": [
+          {
+            "f1": 0.25806451612903225,
+            "label": "affected_individuals",
+            "precision": 0.23529411764705882,
+            "recall": 0.2857142857142857,
+            "support": 28
+          },
+          {
+            "f1": 0.43410852713178294,
+            "label": "infrastructure_and_utility_damage",
+            "precision": 0.4444444444444444,
+            "recall": 0.42424242424242425,
+            "support": 66
+          },
+          {
+            "f1": 0.0,
+            "label": "injured_or_dead_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 11
+          },
+          {
+            "f1": 0.0,
+            "label": "missing_or_found_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "f1": 0.8698099929627023,
+            "label": "not_humanitarian",
+            "precision": 0.8790896159317212,
+            "recall": 0.8607242339832869,
+            "support": 718
+          },
+          {
+            "f1": 0.3057324840764331,
+            "label": "other_relevant_information",
+            "precision": 0.26373626373626374,
+            "recall": 0.36363636363636365,
+            "support": 66
+          },
+          {
+            "f1": 0.43089430894308944,
+            "label": "rescue_volunteering_or_donation_effort",
+            "precision": 0.424,
+            "recall": 0.4380165289256198,
+            "support": 121
+          },
+          {
+            "f1": 0.5,
+            "label": "vehicle_damage",
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "support": 3
+          }
+        ],
+        "weighted_f1": 0.721234871827789
+      }
+    },
+    "text": {
+      "unflagged_any_candidate": {
+        "accuracy": 0.7633663366336634,
+        "brier_multiclass": 0.3432725458648326,
+        "confusion_matrix": [
+          [
+            8,
+            4,
+            0,
+            0,
+            4,
+            3,
+            9,
+            0
+          ],
+          [
+            2,
+            29,
+            10,
+            0,
+            4,
+            10,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            3,
+            19,
+            7,
+            0,
+            586,
+            45,
+            51,
+            0
+          ],
+          [
+            1,
+            10,
+            1,
+            0,
+            9,
+            37,
+            7,
+            0
+          ],
+          [
+            1,
+            5,
+            2,
+            0,
+            5,
+            8,
+            100,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "ece_10_bins": 0.05727921815794949,
+        "macro_f1": 0.4102364151453065,
+        "macro_precision": 0.3940847348075456,
+        "macro_recall": 0.49312206940227654,
+        "mean_confidence": 0.7968518286943376,
+        "n": 1010,
+        "nll": 0.7282488874032489,
+        "per_class": [
+          {
+            "f1": 0.37209302325581395,
+            "label": "affected_individuals",
+            "precision": 0.5333333333333333,
+            "recall": 0.2857142857142857,
+            "support": 28
+          },
+          {
+            "f1": 0.42962962962962964,
+            "label": "infrastructure_and_utility_damage",
+            "precision": 0.42028985507246375,
+            "recall": 0.4393939393939394,
+            "support": 66
+          },
+          {
+            "f1": 0.4888888888888889,
+            "label": "injured_or_dead_people",
+            "precision": 0.3235294117647059,
+            "recall": 1.0,
+            "support": 11
+          },
+          {
+            "f1": 0.0,
+            "label": "missing_or_found_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "f1": 0.88855193328279,
+            "label": "not_humanitarian",
+            "precision": 0.9638157894736842,
+            "recall": 0.8241912798874824,
+            "support": 711
+          },
+          {
+            "f1": 0.44047619047619047,
+            "label": "other_relevant_information",
+            "precision": 0.3592233009708738,
+            "recall": 0.5692307692307692,
+            "support": 65
+          },
+          {
+            "f1": 0.6622516556291391,
+            "label": "rescue_volunteering_or_donation_effort",
+            "precision": 0.5524861878453039,
+            "recall": 0.8264462809917356,
+            "support": 121
+          },
+          {
+            "f1": 0.0,
+            "label": "vehicle_damage",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 3
+          }
+        ],
+        "weighted_f1": 0.7769066982778594
+      },
+      "unflagged_literal": {
+        "accuracy": 0.7632612966601179,
+        "brier_multiclass": 0.34258148047548165,
+        "confusion_matrix": [
+          [
+            8,
+            4,
+            0,
+            0,
+            4,
+            3,
+            9,
+            0
+          ],
+          [
+            2,
+            29,
+            10,
+            0,
+            4,
+            10,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            3,
+            19,
+            7,
+            0,
+            592,
+            46,
+            51,
+            0
+          ],
+          [
+            2,
+            10,
+            1,
+            0,
+            9,
+            37,
+            7,
+            0
+          ],
+          [
+            1,
+            5,
+            2,
+            0,
+            5,
+            8,
+            100,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "ece_10_bins": 0.0567868758864224,
+        "macro_f1": 0.40857369303999613,
+        "macro_precision": 0.38953050831989955,
+        "macro_recall": 0.4920841376906203,
+        "mean_confidence": 0.7965759782519409,
+        "n": 1018,
+        "nll": 0.7272824565696886,
+        "per_class": [
+          {
+            "f1": 0.36363636363636365,
+            "label": "affected_individuals",
+            "precision": 0.5,
+            "recall": 0.2857142857142857,
+            "support": 28
+          },
+          {
+            "f1": 0.42962962962962964,
+            "label": "infrastructure_and_utility_damage",
+            "precision": 0.42028985507246375,
+            "recall": 0.4393939393939394,
+            "support": 66
+          },
+          {
+            "f1": 0.4888888888888889,
+            "label": "injured_or_dead_people",
+            "precision": 0.3235294117647059,
+            "recall": 1.0,
+            "support": 11
+          },
+          {
+            "f1": 0.0,
+            "label": "missing_or_found_people",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 5
+          },
+          {
+            "f1": 0.8888888888888888,
+            "label": "not_humanitarian",
+            "precision": 0.9641693811074918,
+            "recall": 0.8245125348189415,
+            "support": 718
+          },
+          {
+            "f1": 0.43529411764705883,
+            "label": "other_relevant_information",
+            "precision": 0.3557692307692308,
+            "recall": 0.5606060606060606,
+            "support": 66
+          },
+          {
+            "f1": 0.6622516556291391,
+            "label": "rescue_volunteering_or_donation_effort",
+            "precision": 0.5524861878453039,
+            "recall": 0.8264462809917356,
+            "support": 121
+          },
+          {
+            "f1": 0.0,
+            "label": "vehicle_damage",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 3
+          }
+        ],
+        "weighted_f1": 0.7770130018007911
+      }
+    }
+  },
+  "predictions_sha256": "e2ce73fc9f5f6928d6a6b9135c0598b282ed0fe3405d5fbd93d8fa77b92ff3a7",
+  "primary_model": "fusion",
+  "primary_protocol": "full-cohort 1022 records, no exclusions, 0.75 text + 0.25 image, no temperature scaling",
+  "results": {
+    "fusion": {
+      "accuracy": 0.7729941291585127,
+      "brier_multiclass": 0.30876756403617645,
+      "confidence_bins": [
+        {
+          "accuracy": null,
+          "confidence": null,
+          "high": 0.1,
+          "low": 0.0,
+          "n": 0
+        },
+        {
+          "accuracy": null,
+          "confidence": null,
+          "high": 0.2,
+          "low": 0.1,
+          "n": 0
+        },
+        {
+          "accuracy": 0.38461538461538464,
+          "confidence": 0.26460194473076926,
+          "high": 0.3,
+          "low": 0.2,
+          "n": 13
+        },
+        {
+          "accuracy": 0.3333333333333333,
+          "confidence": 0.35734348275040734,
+          "high": 0.4,
+          "low": 0.3,
+          "n": 54
+        },
+        {
+          "accuracy": 0.46938775510204084,
+          "confidence": 0.45774272357931634,
+          "high": 0.5,
+          "low": 0.4,
+          "n": 98
+        },
+        {
+          "accuracy": 0.543859649122807,
+          "confidence": 0.5452471929684035,
+          "high": 0.6,
+          "low": 0.5,
+          "n": 114
+        },
+        {
+          "accuracy": 0.6068376068376068,
+          "confidence": 0.6533693452166667,
+          "high": 0.7,
+          "low": 0.6,
+          "n": 117
+        },
+        {
+          "accuracy": 0.7857142857142857,
+          "confidence": 0.7506774076393857,
+          "high": 0.8,
+          "low": 0.7,
+          "n": 140
+        },
+        {
+          "accuracy": 0.9653679653679653,
+          "confidence": 0.8599555234372813,
+          "high": 0.9,
+          "low": 0.8,
+          "n": 231
+        },
+        {
+          "accuracy": 1.0,
+          "confidence": 0.9313717669131765,
+          "high": 1.0,
+          "low": 0.9,
+          "n": 255
+        }
+      ],
+      "confusion_matrix": [
+        [
+          10,
+          4,
+          0,
+          0,
+          3,
+          4,
+          7,
+          0
+        ],
+        [
+          2,
+          31,
+          9,
+          0,
+          4,
+          9,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          17,
+          7,
+          0,
+          601,
+          46,
+          49,
+          0
+        ],
+        [
+          2,
+          9,
+          1,
+          0,
+          10,
+          37,
+          7,
+          0
+        ],
+        [
+          0,
+          5,
+          2,
+          0,
+          6,
+          8,
+          100,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "ece_10_bins": 0.05514282359942367,
+      "macro_f1": 0.4270854279598899,
+      "macro_precision": 0.41226221176214944,
+      "macro_recall": 0.505787767592099,
+      "mean_confidence": 0.731352169467641,
+      "n": 1022,
+      "nll": 0.6331598596852405,
+      "per_class": [
+        {
+          "f1": 0.45454545454545453,
+          "label": "affected_individuals",
+          "precision": 0.625,
+          "recall": 0.35714285714285715,
+          "support": 28
+        },
+        {
+          "f1": 0.4626865671641791,
+          "label": "infrastructure_and_utility_damage",
+          "precision": 0.45588235294117646,
+          "recall": 0.4696969696969697,
+          "support": 66
+        },
+        {
+          "f1": 0.5,
+          "label": "injured_or_dead_people",
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "support": 11
+        },
+        {
+          "f1": 0.0,
+          "label": "missing_or_found_people",
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 5
+        },
+        {
+          "f1": 0.8930163447251115,
+          "label": "not_humanitarian",
+          "precision": 0.9631410256410257,
+          "recall": 0.832409972299169,
+          "support": 722
+        },
+        {
+          "f1": 0.43529411764705883,
+          "label": "other_relevant_information",
+          "precision": 0.3557692307692308,
+          "recall": 0.5606060606060606,
+          "support": 66
+        },
+        {
+          "f1": 0.6711409395973155,
+          "label": "rescue_volunteering_or_donation_effort",
+          "precision": 0.5649717514124294,
+          "recall": 0.8264462809917356,
+          "support": 121
+        },
+        {
+          "f1": 0.0,
+          "label": "vehicle_damage",
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 3
+        }
+      ],
+      "weighted_f1": 0.7861642392442467
+    },
+    "image": {
+      "accuracy": 0.7201565557729941,
+      "brier_multiclass": 0.39697602561539425,
+      "confidence_bins": [
+        {
+          "accuracy": null,
+          "confidence": null,
+          "high": 0.1,
+          "low": 0.0,
+          "n": 0
+        },
+        {
+          "accuracy": null,
+          "confidence": null,
+          "high": 0.2,
+          "low": 0.1,
+          "n": 0
+        },
+        {
+          "accuracy": 0.3125,
+          "confidence": 0.2812608256935625,
+          "high": 0.3,
+          "low": 0.2,
+          "n": 16
+        },
+        {
+          "accuracy": 0.3333333333333333,
+          "confidence": 0.35760856866839996,
+          "high": 0.4,
+          "low": 0.3,
+          "n": 90
+        },
+        {
+          "accuracy": 0.45614035087719296,
+          "confidence": 0.4538847027640877,
+          "high": 0.5,
+          "low": 0.4,
+          "n": 114
+        },
+        {
+          "accuracy": 0.5342465753424658,
+          "confidence": 0.5523617737097192,
+          "high": 0.6,
+          "low": 0.5,
+          "n": 146
+        },
+        {
+          "accuracy": 0.7638888888888888,
+          "confidence": 0.6504409607086319,
+          "high": 0.7,
+          "low": 0.6,
+          "n": 144
+        },
+        {
+          "accuracy": 0.8402061855670103,
+          "confidence": 0.7503380065726031,
+          "high": 0.8,
+          "low": 0.7,
+          "n": 194
+        },
+        {
+          "accuracy": 0.9219512195121952,
+          "confidence": 0.8514260809596438,
+          "high": 0.9,
+          "low": 0.8,
+          "n": 205
+        },
+        {
+          "accuracy": 0.9646017699115044,
+          "confidence": 0.9348042807747788,
+          "high": 1.0,
+          "low": 0.9,
+          "n": 113
+        }
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          1,
+          0,
+          0,
+          6,
+          4,
+          9,
+          0
+        ],
+        [
+          6,
+          28,
+          0,
+          0,
+          5,
+          13,
+          14,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          2,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          9,
+          14,
+          1,
+          0,
+          622,
+          41,
+          35,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          0,
+          27,
+          24,
+          9,
+          0
+        ],
+        [
+          9,
+          10,
+          0,
+          0,
+          43,
+          6,
+          53,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "ece_10_bins": 0.05595132962247262,
+      "macro_f1": 0.34991733432860417,
+      "macro_precision": 0.40590606468533086,
+      "macro_recall": 0.3383048475909216,
+      "mean_confidence": 0.6736564788741516,
+      "n": 1022,
+      "nll": 0.8587353335350009,
+      "per_class": [
+        {
+          "f1": 0.25806451612903225,
+          "label": "affected_individuals",
+          "precision": 0.23529411764705882,
+          "recall": 0.2857142857142857,
+          "support": 28
+        },
+        {
+          "f1": 0.43410852713178294,
+          "label": "infrastructure_and_utility_damage",
+          "precision": 0.4444444444444444,
+          "recall": 0.42424242424242425,
+          "support": 66
+        },
+        {
+          "f1": 0.0,
+          "label": "injured_or_dead_people",
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 11
+        },
+        {
+          "f1": 0.0,
+          "label": "missing_or_found_people",
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 5
+        },
+        {
+          "f1": 0.8705388383484954,
+          "label": "not_humanitarian",
+          "precision": 0.8797736916548797,
+          "recall": 0.8614958448753463,
+          "support": 722
+        },
+        {
+          "f1": 0.3057324840764331,
+          "label": "other_relevant_information",
+          "precision": 0.26373626373626374,
+          "recall": 0.36363636363636365,
+          "support": 66
+        },
+        {
+          "f1": 0.43089430894308944,
+          "label": "rescue_volunteering_or_donation_effort",
+          "precision": 0.424,
+          "recall": 0.4380165289256198,
+          "support": 121
+        },
+        {
+          "f1": 0.5,
+          "label": "vehicle_damage",
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "support": 3
+        }
+      ],
+      "weighted_f1": 0.7223312777505702
+    },
+    "text": {
+      "accuracy": 0.761252446183953,
+      "brier_multiclass": 0.344640856790145,
+      "confidence_bins": [
+        {
+          "accuracy": null,
+          "confidence": null,
+          "high": 0.1,
+          "low": 0.0,
+          "n": 0
+        },
+        {
+          "accuracy": null,
+          "confidence": null,
+          "high": 0.2,
+          "low": 0.1,
+          "n": 0
+        },
+        {
+          "accuracy": 0.0,
+          "confidence": 0.2825015723702,
+          "high": 0.3,
+          "low": 0.2,
+          "n": 5
+        },
+        {
+          "accuracy": 0.38461538461538464,
+          "confidence": 0.3646691777766667,
+          "high": 0.4,
+          "low": 0.3,
+          "n": 39
+        },
+        {
+          "accuracy": 0.3492063492063492,
+          "confidence": 0.4597259258467619,
+          "high": 0.5,
+          "low": 0.4,
+          "n": 63
+        },
+        {
+          "accuracy": 0.5333333333333333,
+          "confidence": 0.5446612510416443,
+          "high": 0.6,
+          "low": 0.5,
+          "n": 90
+        },
+        {
+          "accuracy": 0.5319148936170213,
+          "confidence": 0.6617638468741914,
+          "high": 0.7,
+          "low": 0.6,
+          "n": 94
+        },
+        {
+          "accuracy": 0.7383177570093458,
+          "confidence": 0.7504182574905236,
+          "high": 0.8,
+          "low": 0.7,
+          "n": 107
+        },
+        {
+          "accuracy": 0.7048192771084337,
+          "confidence": 0.8545185489109337,
+          "high": 0.9,
+          "low": 0.8,
+          "n": 166
+        },
+        {
+          "accuracy": 0.9759825327510917,
+          "confidence": 0.9502459631736289,
+          "high": 1.0,
+          "low": 0.9,
+          "n": 458
+        }
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          4,
+          0,
+          0,
+          4,
+          3,
+          9,
+          0
+        ],
+        [
+          2,
+          29,
+          10,
+          0,
+          4,
+          10,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          19,
+          7,
+          0,
+          593,
+          48,
+          52,
+          0
+        ],
+        [
+          2,
+          10,
+          1,
+          0,
+          9,
+          37,
+          7,
+          0
+        ],
+        [
+          1,
+          5,
+          2,
+          0,
+          5,
+          8,
+          100,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "ece_10_bins": 0.05901236692172993,
+      "macro_f1": 0.4074392537863424,
+      "macro_precision": 0.3883192577922159,
+      "macro_recall": 0.4916862758244022,
+      "mean_confidence": 0.7956752809468023,
+      "n": 1022,
+      "nll": 0.7296092278565023,
+      "per_class": [
+        {
+          "f1": 0.36363636363636365,
+          "label": "affected_individuals",
+          "precision": 0.5,
+          "recall": 0.2857142857142857,
+          "support": 28
+        },
+        {
+          "f1": 0.42962962962962964,
+          "label": "infrastructure_and_utility_damage",
+          "precision": 0.42028985507246375,
+          "recall": 0.4393939393939394,
+          "support": 66
+        },
+        {
+          "f1": 0.4888888888888889,
+          "label": "injured_or_dead_people",
+          "precision": 0.3235294117647059,
+          "recall": 1.0,
+          "support": 11
+        },
+        {
+          "f1": 0.0,
+          "label": "missing_or_found_people",
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 5
+        },
+        {
+          "f1": 0.887060583395662,
+          "label": "not_humanitarian",
+          "precision": 0.9642276422764228,
+          "recall": 0.8213296398891967,
+          "support": 722
+        },
+        {
+          "f1": 0.43023255813953487,
+          "label": "other_relevant_information",
+          "precision": 0.3490566037735849,
+          "recall": 0.5606060606060606,
+          "support": 66
+        },
+        {
+          "f1": 0.6600660066006601,
+          "label": "rescue_volunteering_or_donation_effort",
+          "precision": 0.5494505494505495,
+          "recall": 0.8264462809917356,
+          "support": 121
+        },
+        {
+          "f1": 0.0,
+          "label": "vehicle_damage",
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 3
+        }
+      ],
+      "weighted_f1": 0.7755736089654683
+    }
+  },
+  "source_sha256": {
+    "image_weights": "58aa63ced287582e8ce49fc7fa831eaec14f1108955770c9bc18335a23ea8da4",
+    "step74_report": "8bf0e062474bf6c46e341f7c1f2c13ea2830b900d0aa184b4c5caed26dbd7009",
+    "step75_report": "b137b28ed19bb227a0485e167b2eb514be774e0d142f79fd3e5d500cf664c0c2",
+    "step87_integrity": "724fa584978a87ad4e664a90593aa4ae7332890b3b290e16338c1cdb51f30e79",
+    "step87_report": "b033638ad64616886f74a7aa13cd1e8502aba931159faf444c1245765d34d52d",
+    "step91_flags": "6f5124d87105610ba0adff7e4364386054df1882e862d18c33579300bb11978b",
+    "step91_report": "76e365562c652f41c7fb9e764e239c30336eae956db9965067547e5ea76479df",
+    "step92_report": "5844ef63a60850cecf9a4badccbc3c8b1630300774dfd83d9472e5392654c277",
+    "test_manifest": "3140869d3e0bae207e81c25b55115f0a9695e96157f110a84c5918470a532c54",
+    "text_config": "676724adfa1a2c5cebe7606bc3544d6dbdb2ffd035e8b29e2c1c1020f7dfdb6f",
+    "text_weights": "6f01fd322074e557b4e30d513dac1de79eb40cab9fa5a8f195afd14eac74ca6d",
+    "tokenizer_config": "b63798fe2c1da284a5961b1c6a8c45ea5b3932caf23a1fce7b9c0853bdf2cab0"
+  },
+  "stage": 93,
+  "status": "ONE_TIME_FROZEN_SRILANKA_TEST_EVALUATION_COMPLETE",
+  "test_n": 1022,
+  "test_tuning_performed": false,
+  "train_performed": false
+}

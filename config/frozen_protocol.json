@@ -1,0 +1,39 @@
+{
+  "project": "Flood AI reproducibility",
+  "separate_experiments": [
+    "SpaceNet8 satellite segmentation",
+    "CrisisMMD humanitarian image-text classification"
+  ],
+  "crisismmd": {
+    "task": "8-class humanitarian image-text classification",
+    "development_examples": 12556,
+    "validation_event": "hurricane_irma",
+    "test_event": "srilanka_floods",
+    "test_examples": 1022,
+    "text_model": "xlm-roberta-base",
+    "image_model": "swin_tiny_patch4_window7_224.ms_in1k",
+    "max_text_length": 128,
+    "image_size": 224,
+    "text_weight": 0.75,
+    "image_weight": 0.25,
+    "temperature_scaling": false,
+    "frozen_text_checkpoint_sha256": "6f01fd322074e557b4e30d513dac1de79eb40cab9fa5a8f195afd14eac74ca6d",
+    "frozen_image_checkpoint_sha256": "58aa63ced287582e8ce49fc7fa831eaec14f1108955770c9bc18335a23ea8da4",
+    "test_manifest_sha256": "3140869d3e0bae207e81c25b55115f0a9695e96157f110a84c5918470a532c54",
+    "prediction_sha256": "e2ce73fc9f5f6928d6a6b9135c0598b282ed0fe3405d5fbd93d8fa77b92ff3a7"
+  },
+  "spaceNet8": {
+    "louisiana_validation_tiles": 1005,
+    "louisiana_macro_iou": 0.2594453817,
+    "germany_external_tiles": 1272,
+    "germany_macro_iou": 0.1196002617,
+    "germany_flooded_road_recall": 0.02275406
+  },
+  "scientific_caveats": [
+    "SpaceNet8 and CrisisMMD are not jointly trained",
+    "original alpha selected on Hurricane Irma validation",
+    "Sri Lanka labels historically visible",
+    "12 Sri Lanka candidate overlaps pending human review",
+    "cross-lingual transfer, attention fusion, humanitarian prioritization not demonstrated"
+  ]
+}

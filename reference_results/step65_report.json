@@ -1,0 +1,296 @@
+{
+  "stage": 65,
+  "created_utc": "2026-11-21T01:54:22.403772+00:00",
+  "status": "COMPLETE_READ_ONLY_POST_TEST_DIAGNOSTIC",
+  "no_new_germany_inference": true,
+  "no_model_training": true,
+  "no_threshold_optimization": true,
+  "no_germany_manifest_or_image_access": true,
+  "input_reports_sha256": {
+    "step64": "542d0745e136c3ee0661c07f7f3812e68f28319830f3df9c82d356d71a2fdb04",
+    "step60": "4e796b57e1605fbd61d7d94964f46e8fe5581b5214a1d7d4c954cd4e0d2a2ee9"
+  },
+  "optional_per_source_file_status": "VERIFIED_AGAINST_STEP64",
+  "germany": {
+    "valid_pixels": 208058775,
+    "sources": 202,
+    "tiles": 1272,
+    "macro_iou": 0.11960026171305937,
+    "macro_iou_bootstrap_95ci": [
+      0.09926913416567074,
+      0.14316742181072975
+    ],
+    "classes": {
+      "benchmark_nonflood_building": {
+        "tp": 385075,
+        "fp": 418147,
+        "fn": 1309525,
+        "tn": 205946028,
+        "support_positive": 1694600,
+        "predicted_positive": 803222,
+        "truth_prevalence": 0.008144813887325828,
+        "prediction_fraction": 0.0038605533460436842,
+        "iou": 0.18226271295143243,
+        "dice": 0.3083286158901635,
+        "precision": 0.479412914486904,
+        "recall": 0.2272365159919745,
+        "false_positive_rate": 0.0020262577067943115,
+        "false_negative_rate": 0.7727634840080255,
+        "prediction_to_truth_positive_ratio": 0.47398914198040837
+      },
+      "benchmark_flood_building": {
+        "tp": 137497,
+        "fp": 707229,
+        "fn": 570010,
+        "tn": 206644039,
+        "support_positive": 707507,
+        "predicted_positive": 844726,
+        "truth_prevalence": 0.003400515070801508,
+        "prediction_fraction": 0.004060035439505015,
+        "iou": 0.09718915755306998,
+        "dice": 0.17716025880135264,
+        "precision": 0.16277112341753422,
+        "recall": 0.19434012667012482,
+        "false_positive_rate": 0.0034107773095460405,
+        "false_negative_rate": 0.8056598733298752,
+        "prediction_to_truth_positive_ratio": 1.1939471976955705
+      },
+      "benchmark_nonflood_road": {
+        "tp": 992675,
+        "fp": 1398408,
+        "fn": 3145188,
+        "tn": 202522504,
+        "support_positive": 4137863,
+        "predicted_positive": 2391083,
+        "truth_prevalence": 0.019887952334622754,
+        "prediction_fraction": 0.011492343930218757,
+        "iou": 0.17930390329519635,
+        "dice": 0.3040843039596284,
+        "precision": 0.41515706481121734,
+        "recall": 0.23990040269578766,
+        "false_positive_rate": 0.0068575997737789635,
+        "false_negative_rate": 0.7600995973042124,
+        "prediction_to_truth_positive_ratio": 0.577854559225378
+      },
+      "benchmark_flood_road": {
+        "tp": 20634,
+        "fp": 143502,
+        "fn": 886193,
+        "tn": 207008446,
+        "support_positive": 906827,
+        "predicted_positive": 164136,
+        "truth_prevalence": 0.004358513597900401,
+        "prediction_fraction": 0.0007888924656025683,
+        "iou": 0.019645273052538777,
+        "dice": 0.03853354410936699,
+        "precision": 0.1257128235122094,
+        "recall": 0.022754064446691594,
+        "false_positive_rate": 0.0006927378737466664,
+        "false_negative_rate": 0.9772459355533084,
+        "prediction_to_truth_positive_ratio": 0.18100034515955082
+      }
+    }
+  },
+  "louisiana_reference": {
+    "macro_iou": 0.259445381662112,
+    "classes": {
+      "benchmark_nonflood_building": {
+        "tp": 181244,
+        "fp": 284460,
+        "fn": 498904,
+        "tn": 121016103,
+        "support_positive": 680148,
+        "predicted_positive": 465704,
+        "truth_prevalence": 0.005575865187406557,
+        "prediction_fraction": 0.0038178495286849082,
+        "iou": 0.18789394240976645,
+        "dice": 0.316348010039691,
+        "precision": 0.38918282857780906,
+        "recall": 0.2664772961179038,
+        "false_positive_rate": 0.0023450839218281286,
+        "false_negative_rate": 0.7335227038820963,
+        "prediction_to_truth_positive_ratio": 0.6847097984556303
+      },
+      "benchmark_flood_building": {
+        "tp": 841186,
+        "fp": 1174322,
+        "fn": 549907,
+        "tn": 119415296,
+        "support_positive": 1391093,
+        "predicted_positive": 2015508,
+        "truth_prevalence": 0.011404204718891989,
+        "prediction_fraction": 0.016523169798542986,
+        "iou": 0.32789470709417384,
+        "dice": 0.49385648627473544,
+        "precision": 0.41735681525451646,
+        "recall": 0.60469429434265,
+        "false_positive_rate": 0.009738168338836598,
+        "false_negative_rate": 0.39530570565735,
+        "prediction_to_truth_positive_ratio": 1.4488664668717333
+      },
+      "benchmark_nonflood_road": {
+        "tp": 365906,
+        "fp": 653161,
+        "fn": 632067,
+        "tn": 120329577,
+        "support_positive": 997973,
+        "predicted_positive": 1019067,
+        "truth_prevalence": 0.008181400090379863,
+        "prediction_fraction": 0.008354329070929912,
+        "iou": 0.22160890636374758,
+        "dice": 0.3628148177527466,
+        "precision": 0.3590598066662938,
+        "recall": 0.3666491979241923,
+        "false_positive_rate": 0.005398794991728489,
+        "false_negative_rate": 0.6333508020758076,
+        "prediction_to_truth_positive_ratio": 1.0211368443835656
+      },
+      "benchmark_flood_road": {
+        "tp": 615834,
+        "fp": 823724,
+        "fn": 610598,
+        "tn": 119930555,
+        "support_positive": 1226432,
+        "predicted_positive": 1439558,
+        "truth_prevalence": 0.010054310963968721,
+        "prediction_fraction": 0.011801521635662544,
+        "iou": 0.3003839707807601,
+        "dice": 0.4619927306554038,
+        "precision": 0.4277938089330197,
+        "recall": 0.5021346474977821,
+        "false_positive_rate": 0.006821489116754198,
+        "false_negative_rate": 0.4978653525022178,
+        "prediction_to_truth_positive_ratio": 1.173777266085686
+      }
+    }
+  },
+  "cross_domain_comparison": {
+    "benchmark_nonflood_building": {
+      "louisiana_iou": 0.18789394240976645,
+      "germany_iou": 0.18226271295143243,
+      "iou_delta_percentage_points": -0.5631229458334025,
+      "louisiana_recall": 0.2664772961179038,
+      "germany_recall": 0.2272365159919745,
+      "recall_delta_percentage_points": -3.924078012592927
+    },
+    "benchmark_flood_building": {
+      "louisiana_iou": 0.32789470709417384,
+      "germany_iou": 0.09718915755306998,
+      "iou_delta_percentage_points": -23.070554954110385,
+      "louisiana_recall": 0.60469429434265,
+      "germany_recall": 0.19434012667012482,
+      "recall_delta_percentage_points": -41.03541676725252
+    },
+    "benchmark_nonflood_road": {
+      "louisiana_iou": 0.22160890636374758,
+      "germany_iou": 0.17930390329519635,
+      "iou_delta_percentage_points": -4.230500306855123,
+      "louisiana_recall": 0.3666491979241923,
+      "germany_recall": 0.23990040269578766,
+      "recall_delta_percentage_points": -12.674879522840465
+    },
+    "benchmark_flood_road": {
+      "louisiana_iou": 0.3003839707807601,
+      "germany_iou": 0.019645273052538777,
+      "iou_delta_percentage_points": -28.073869772822135,
+      "louisiana_recall": 0.5021346474977821,
+      "germany_recall": 0.022754064446691594,
+      "recall_delta_percentage_points": -47.93805830510905
+    }
+  },
+  "macro_iou_delta_percentage_points": -13.984511994905263,
+  "source_analysis": {
+    "status": "VERIFIED_AGAINST_STEP64",
+    "source_count": 202,
+    "source_level_diagnostics": {
+      "benchmark_nonflood_building": {
+        "sources_with_gt_positive": 118,
+        "sources_with_zero_tp_among_gt_positive": 29,
+        "sources_with_zero_predictions_among_gt_positive": 23,
+        "median_source_iou_when_gt_positive": 0.14566729487075275,
+        "source_iou_quartiles_when_gt_positive": [
+          0.00026345263231076544,
+          0.29061700062799845
+        ],
+        "note": "Unweighted source-IoU summaries differ from aggregate (micro) pixel IoU."
+      },
+      "benchmark_flood_building": {
+        "sources_with_gt_positive": 42,
+        "sources_with_zero_tp_among_gt_positive": 12,
+        "sources_with_zero_predictions_among_gt_positive": 6,
+        "median_source_iou_when_gt_positive": 0.04147709790485336,
+        "source_iou_quartiles_when_gt_positive": [
+          0.0,
+          0.12283318756621228
+        ],
+        "note": "Unweighted source-IoU summaries differ from aggregate (micro) pixel IoU."
+      },
+      "benchmark_nonflood_road": {
+        "sources_with_gt_positive": 186,
+        "sources_with_zero_tp_among_gt_positive": 29,
+        "sources_with_zero_predictions_among_gt_positive": 14,
+        "median_source_iou_when_gt_positive": 0.131849069293542,
+        "source_iou_quartiles_when_gt_positive": [
+          0.04107207166219519,
+          0.24569017252542927
+        ],
+        "note": "Unweighted source-IoU summaries differ from aggregate (micro) pixel IoU."
+      },
+      "benchmark_flood_road": {
+        "sources_with_gt_positive": 63,
+        "sources_with_zero_tp_among_gt_positive": 34,
+        "sources_with_zero_predictions_among_gt_positive": 17,
+        "median_source_iou_when_gt_positive": 0.0,
+        "source_iou_quartiles_when_gt_positive": [
+          0.0,
+          0.013386160639212804
+        ],
+        "note": "Unweighted source-IoU summaries differ from aggregate (micro) pixel IoU."
+      }
+    },
+    "csv_sha256": "c460bd3e2b6a7e5c7b1c536429295f2471b8af814c291e085c551b29eaec89b2"
+  },
+  "observations": [
+    {
+      "finding": "flooded_road_low_sensitivity",
+      "evidence": {
+        "recall": 0.022754064446691594,
+        "false_negatives": 886193,
+        "true_positives": 20634,
+        "ground_truth_positive": 906827
+      },
+      "interpretation": "Few reference-positive flooded-road pixels were recovered. This is established by confusion counts."
+    },
+    {
+      "finding": "flooded_road_low_prediction_prevalence",
+      "evidence": {
+        "predicted_positive": 164136,
+        "truth_positive": 906827,
+        "prediction_to_truth_ratio": 0.18100034515955082
+      },
+      "interpretation": "Predicted flooded-road positives are much fewer than reference positives. This does NOT identify the cause (threshold suppression, image distribution, labels, or model representation)."
+    },
+    {
+      "finding": "flooded_building_recall_drop",
+      "evidence": {
+        "louisiana_recall": 0.60469429434265,
+        "germany_recall": 0.19434012667012482
+      },
+      "interpretation": "Flooded-building recall is lower in the external geography."
+    }
+  ],
+  "causal_explanations_not_identifiable_from_aggregate_confusion_counts": [
+    "Whether flood-priority thresholds suppress correct Germany predictions",
+    "Whether imagery intensity or resolution differences caused errors",
+    "Whether Germany labels have different conventions",
+    "Whether domain adaptation would improve performance"
+  ],
+  "scientific_reporting_guardrails": [
+    "Germany has already been used as the one-time external test. Do not select or tune a model on Germany and still call it an untouched independent test.",
+    "Performance differences between Louisiana and Germany are descriptive and not paired or controlled.",
+    "Nonflood benchmark labels are not verified negatives.",
+    "Louisiana train/validation acquisition independence remains unverified.",
+    "Source-level bootstrap does not establish acquisition independence.",
+    "A new independently reserved test cohort is required for unbiased assessment of any revised method."
+  ]
+}

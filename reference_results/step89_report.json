@@ -1,0 +1,78 @@
+{
+  "connected_components": 65,
+  "created_utc": "2026-11-22T14:29:47.863602+00:00",
+  "decision": "HOLD_FINAL_TEST_PENDING_REVIEW",
+  "exclusive_evidence_tier_counts": {
+    "exact_image_bytes": 245,
+    "exact_normalized_text": 2,
+    "image_dhash_candidate": 199,
+    "text_simhash_candidate": 75
+  },
+  "human_adjudications_completed": 0,
+  "input_candidate_pairs": 521,
+  "interpretation": "Exact-image-byte matches establish literal shared image content, not by themselves proof of training leakage. Heuristic near matches require human adjudication. No records excluded.",
+  "limitations": [
+    "Results are computed from the Step88 pairs CSV only; cannot inspect pair content or ground truth.",
+    "Step88 audit already accessed Sri Lanka unlabeled content; its publisher labels existed historically.",
+    "Cross-partition near-duplicate heuristics can both overflag and miss important repetitions.",
+    "A connected component may contain chains of pairwise similarities; not all members necessarily share identical content.",
+    "Event independence and credible confirmatory generalization are not established by this queue.",
+    "Neither existing model predictions nor validation/test labels were used here."
+  ],
+  "model_inference_performed": false,
+  "near_duplicate_clearance_established": false,
+  "original_manifests_opened": false,
+  "pairs_requiring_adjudication": 521,
+  "partition_impact": [
+    {
+      "any_candidate_fraction": 0.014256132526282255,
+      "any_candidate_records": 179,
+      "automatic_exclusion_approved": 0,
+      "literal_match_fraction": 0.00796431984708506,
+      "literal_match_records": 100,
+      "split": "train",
+      "total_records": 12556,
+      "unflagged_if_broad_sensitivity": 12377,
+      "unflagged_if_literal_sensitivity": 12456
+    },
+    {
+      "any_candidate_fraction": 0.029085257548845472,
+      "any_candidate_records": 131,
+      "automatic_exclusion_approved": 0,
+      "literal_match_fraction": 0.009325044404973356,
+      "literal_match_records": 42,
+      "split": "validation",
+      "total_records": 4504,
+      "unflagged_if_broad_sensitivity": 4373,
+      "unflagged_if_literal_sensitivity": 4462
+    },
+    {
+      "any_candidate_fraction": 0.011741682974559686,
+      "any_candidate_records": 12,
+      "automatic_exclusion_approved": 0,
+      "literal_match_fraction": 0.003913894324853229,
+      "literal_match_records": 4,
+      "split": "test",
+      "total_records": 1022,
+      "unflagged_if_broad_sensitivity": 1010,
+      "unflagged_if_literal_sensitivity": 1018
+    }
+  ],
+  "relation_pair_counts": {
+    "train–test": 25,
+    "train–validation": 475,
+    "validation–test": 21
+  },
+  "sensitivity_warning": "Flag-based unflagged counts are potential descriptive sensitivity subsets only; removing records after inspecting outcomes can introduce bias. Freeze any protocol before use.",
+  "source_sha256": {
+    "step88_integrity": "0bfe4ee1922708ddb39179e757d401d94db8d2f73dc55ecb4984eac76d4b5465",
+    "step88_pairs": "f009e33a942b45aacdc1b50a656af064527c8ce50d201b314d50d1fc9e98f0d6",
+    "step88_report": "2d2f590148a720f7f2e8b8825042dafce14e5d2cad63858aa09d26323f09d613"
+  },
+  "stage": 89,
+  "status": "DUPLICATE_ADJUDICATION_QUEUE_CREATED_REVIEW_PENDING",
+  "test_images_or_text_read": false,
+  "test_ready_for_confirmatory_claim": false,
+  "training_performed": false,
+  "validation_or_test_labels_read": false
+}

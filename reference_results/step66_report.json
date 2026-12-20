@@ -1,0 +1,40 @@
+{
+  "stage": 66,
+  "status": "READ_ONLY_REPORTING_PACKAGE_CREATED",
+  "created_utc": "2026-11-21T02:01:19.075705+00:00",
+  "training_performed": false,
+  "inference_performed": false,
+  "germany_images_or_manifest_read": false,
+  "threshold_tuning_performed": false,
+  "louisiana_macro_iou_fixed050_baseline": 0.15256340971095855,
+  "louisiana_macro_iou_fixed050_balanced_dice": 0.23776503484154293,
+  "paired_delta_pp": 8.520162513058438,
+  "paired_delta_95ci_pp": [
+    6.969328371462469,
+    10.112372335331768
+  ],
+  "louisiana_macro_iou_validation_selected_policy": 0.259445381662112,
+  "germany_macro_iou_frozen_external": 0.11960026171305937,
+  "germany_macro_iou_95ci": [
+    0.09926913416567074,
+    0.14316742181072975
+  ],
+  "delta_germany_minus_louisiana_pp": -13.984511994905263,
+  "germany_flood_road_recall": 0.022754064446691594,
+  "publication_claim_constraints": [
+    "No verified negative non-flood labels",
+    "No verified Louisiana acquisition independence",
+    "Selection bias on Louisiana validation",
+    "No tuning on Germany",
+    "No demonstrated cross-lingual/multimodal humanitarian priority model"
+  ],
+  "source_report_sha256": {
+    "lock": "f530b7cecfb97672c5230830657ea8bd02de5d56dfbf7fae00517fd3da55e9b0",
+    "step54": "3f542bf04d0d3a64fe59c7d888b4d0eb051181cc4d8ba005e18cf6bee1111c38",
+    "step56": "0f70a7e459f3d4322f9bc0b31e88a96da45e12dccf4c6f582ea8628b57fcdf40",
+    "step60": "4e796b57e1605fbd61d7d94964f46e8fe5581b5214a1d7d4c954cd4e0d2a2ee9",
+    "step64": "542d0745e136c3ee0661c07f7f3812e68f28319830f3df9c82d356d71a2fdb04",
+    "step65": "4e3d821affe398855e55fd833774e034ec863bcf35c04d7da53954b48cd24591"
+  },
+  "figure_warnings": []
+}
